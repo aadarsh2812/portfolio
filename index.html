@@ -85,7 +85,7 @@
               <span class="proof-badge"><i class="fas fa-comments"></i> 130+ Stakeholder Interviews</span>
               <span class="proof-badge"><i class="fas fa-stopwatch"></i> 10+ Hrs Field Data</span>
               <span class="proof-badge"><i class="fas fa-sync-alt"></i> 3 Prototype Iterations</span>
-              <span class="proof-badge"><i class="fas fa-microchip"></i> SkyWater 130nm ASIC Flow</span>
+              <span class="proof-badge"><i class="fas fa-microchip"></i> MORPH 0.8 &micro;m ASIC Flow</span>
             </div>
             <ul class="list-inline list-social-icons mb-4">
               <li class="list-inline-item">
@@ -687,48 +687,46 @@
         <h4 class="projects-subheading mb-4"><i class="fas fa-microchip text-primary mr-2"></i>VLSI &middot; RTL
           &middot; ASIC &middot; Architecture</h4>
 
-        <!-- Tiny Tapeout SKY 26d ASIC Project Card -->
+        <!-- MORPH ASIC Project Card -->
         <div class="resume-item project-card d-flex flex-column flex-md-row mb-5">
           <div class="resume-content mr-auto">
             <div class="project-card-inner">
               <div class="project-img-wrap">
-                <img src="assets/web_img/ttlogo.png" alt="Tiny Tapeout SKY 26d" class="project-thumbnail"
+                <img src="https://raw.githubusercontent.com/aadarsh2812/Morph/HEAD/docs/figures/os0001-klayout-annotated.png" alt="Annotated MORPH OS0001 chip layout" class="project-thumbnail"
                   style="object-fit: contain; background: var(--bg-alt); padding: 8px;">
               </div>
               <div class="project-details">
                 <div class="d-flex align-items-baseline justify-content-between flex-wrap gap-2 mb-1">
-                  <h3 class="mb-0">Tiny Tapeout SKY 26d &mdash; Custom Silicon Macro</h3>
+                  <h3 class="mb-0">MORPH &mdash; Neural MAC Coprocessor</h3>
                   <span class="badge badge-warning text-dark font-weight-bold"
                     style="font-size: 0.72rem; letter-spacing: 0.05em; text-transform: uppercase;">
-                    <i class="fas fa-circle-notch fa-spin mr-1 text-warning"></i> Design Phase Active
+                    <i class="fas fa-circle-notch fa-spin mr-1 text-warning"></i> Awaiting Shortlisting
                   </span>
                 </div>
-                <div class="subheading mb-2">SkyWater 130nm PDK &middot; Open-Source Silicon Initiative &middot; Shuttle
-                  SKY 26d</div>
+                <div class="subheading mb-2">SCL 0.8 &micro;m CP8D PDK &middot; SCL Mohali MPW Shuttle</div>
 
                 <div class="tt-countdown-pill px-3 py-1 mb-3 rounded"
                   style="background: rgba(26, 24, 20, 0.04); border: 1px solid var(--border-subtle); font-size: 0.8rem; font-family: var(--font-body);">
                   <i class="fas fa-hourglass-half text-primary mr-1"></i>
-                  <strong>Shuttle Closes: 30 Nov 2026 &middot;</strong>
-                  <span><span id="tt-days">--</span>d <span id="tt-hours">--</span>h <span id="tt-mins">--</span>m <span
-                      id="tt-secs">--</span>s remaining</span>
+                  <strong>Submitted to SCL Mohali &middot;</strong>
+                  <span>Awaiting shortlisting for a free-of-cost MPW shuttle tapeout</span>
                 </div>
 
-                <p>Designing a custom digital silicon macro for fabrication on physical silicon using the
-                  <strong>SkyWater 130nm open-source PDK</strong> through the Tiny Tapeout SKY 26d shuttle. Executing
-                  the complete open-source ASIC flow &mdash; from Verilog RTL architecture and functional verification
-                  to logic synthesis (Yosys), floorplanning, placement, clock tree synthesis, routing (OpenROAD),
-                  DRC/LVS physical verification, and final GDSII generation.
+                <p>MORPH is an SPI-controlled, two-lane multiply-accumulate coprocessor. It multiplies signed 8-bit
+                  activations by signed 4-bit weights and accumulates the results in a 32-bit register. It was built using
+                  the <strong>indigenous 0.8 &micro;m CP8D open-source PDK</strong> launched by SCL Mohali in 2026.
+                  The design is available in the <a href="https://github.com/aadarsh2812/Morph">MORPH GitHub repository</a>
+                  under <a href="https://github.com/aadarsh2812">aadarsh2812</a>.
                 </p>
                 <div class="tech-tags mt-2 mb-2">
-                  <span class="tech-tag">SkyWater 130nm</span>
+                  <span class="tech-tag">SCL 0.8 &micro;m CP8D</span>
                   <span class="tech-tag">ASIC Design</span>
-                  <span class="tech-tag">OpenLane 2</span>
+                  <span class="tech-tag">OpenSTA</span>
                   <span class="tech-tag">Yosys</span>
                   <span class="tech-tag">OpenROAD</span>
                   <span class="tech-tag">GDSII</span>
                   <span class="tech-tag">Verilog RTL</span>
-                  <span class="tech-tag">Silicon Shuttle</span>
+                  <span class="tech-tag">MPW Shuttle</span>
                 </div>
               </div>
             </div>
@@ -764,23 +762,22 @@
           <div class="resume-date text-md-right"><span class="text-primary">2026</span></div>
         </div>
 
-        <!-- Custom NOT Gate Macro -->
+        <!-- MORPH Physical Design and Verification -->
         <div class="resume-item project-card d-flex flex-column flex-md-row mb-5">
           <div class="resume-content mr-auto">
             <div class="project-card-inner">
               <div class="project-img-wrap">
-                <img src="assets/projects/not_gate.png" alt="Custom NOT Gate Macro" class="project-thumbnail">
+                <img src="https://raw.githubusercontent.com/aadarsh2812/Morph/HEAD/docs/images/morph_top_core.png" alt="MORPH core layout" class="project-thumbnail">
               </div>
               <div class="project-details">
-                <h3 class="mb-0">Custom NOT Gate Macro</h3>
-                <div class="subheading mb-2">Physical Design &middot; SkyWater 130nm CMOS Process</div>
-                <p>Implemented a custom NOT gate macro using the SkyWater 130nm CMOS process. The design was constrained
-                  to an absolute die area of 30&times;30 microns with a deterministic pin-ordering (West-In, East-Out)
-                  to
-                  facilitate future hierarchical integration. The flow was executed via OpenLane 2, utilizing Yosys for
-                  logic mapping and OpenROAD for detailed routing, resulting in a DRC-clean GDSII layout.</p>
+                <h3 class="mb-0">MORPH &mdash; RTL to GDSII</h3>
+                <div class="subheading mb-2">Physical Design &middot; SCL 0.8 &micro;m CP8D</div>
+                <p>Mapped the Verilog RTL to CP8D standard cells with Yosys and used OpenROAD for floorplanning,
+                  placement, clock tree synthesis, routing, and parasitic extraction. The flow includes timing analysis
+                  in OpenSTA and DRC and LVS in KLayout for the padframe-integrated GDSII. Download the CP8D Digital PDK
+                  from the <a href="https://echiphub.in/">official eChipHub PDK portal</a>.</p>
                 <div class="tech-tags mt-2 mb-2">
-                  <span class="tech-tag">SkyWater 130nm</span><span class="tech-tag">OpenLane 2</span><span
+                  <span class="tech-tag">SCL 0.8 &micro;m CP8D</span><span class="tech-tag">KLayout</span><span
                     class="tech-tag">Yosys</span><span class="tech-tag">OpenROAD</span><span
                     class="tech-tag">GDSII</span><span class="tech-tag">Physical Design</span><span
                     class="tech-tag">VLSI</span>
@@ -901,43 +898,6 @@
           </div>
           <div class="resume-date text-md-right"><span class="text-primary">2024</span></div>
         </div>
-
-        <!-- Live Countdown Script for Tiny Tapeout -->
-        <script>
-          (function () {
-            var deadline = new Date('2026-11-30T20:00:00Z').getTime();
-            function pad(n) { return String(Math.floor(n)).padStart(2, '0'); }
-
-            function tick() {
-              var now = Date.now();
-              var diff = deadline - now;
-              var dEl = document.getElementById('tt-days');
-              var hEl = document.getElementById('tt-hours');
-              var mEl = document.getElementById('tt-mins');
-              var sEl = document.getElementById('tt-secs');
-              if (!dEl || !hEl || !mEl || !sEl) return;
-              if (diff <= 0) {
-                dEl.textContent = '00';
-                hEl.textContent = '00';
-                mEl.textContent = '00';
-                sEl.textContent = '00';
-                return;
-              }
-              var days = Math.floor(diff / 86400000);
-              var hours = Math.floor((diff % 86400000) / 3600000);
-              var mins = Math.floor((diff % 3600000) / 60000);
-              var secs = Math.floor((diff % 60000) / 1000);
-
-              dEl.textContent = pad(days);
-              hEl.textContent = pad(hours);
-              mEl.textContent = pad(mins);
-              sEl.textContent = pad(secs);
-
-              setTimeout(tick, 1000);
-            }
-            tick();
-          })();
-        </script>
 
       </div>
     </section>
