@@ -708,15 +708,14 @@
                 <div class="tt-countdown-pill px-3 py-1 mb-3 rounded"
                   style="background: rgba(26, 24, 20, 0.04); border: 1px solid var(--border-subtle); font-size: 0.8rem; font-family: var(--font-body);">
                   <i class="fas fa-hourglass-half text-primary mr-1"></i>
-                  <strong>Submitted to SCL Mohali &middot;</strong>
-                  <span>Awaiting shortlisting for a free-of-cost MPW shuttle tapeout</span>
+                  <strong>Shortlisting expected <time id="morph-shortlisting-date" datetime="2026-12-17">17 Dec 2026</time></strong>
+                  <span id="morph-countdown"></span>
                 </div>
 
                 <p>MORPH is an SPI-controlled, two-lane multiply-accumulate coprocessor. It multiplies signed 8-bit
                   activations by signed 4-bit weights and accumulates the results in a 32-bit register. It was built using
                   the <strong>indigenous 0.8 &micro;m CP8D open-source PDK</strong> launched by SCL Mohali in 2026.
-                  The design is available in the <a href="https://github.com/aadarsh2812/Morph">MORPH GitHub repository</a>
-                  under <a href="https://github.com/aadarsh2812">aadarsh2812</a>.
+                  The design was submitted to SCL Mohali for its free-of-cost MPW shuttle.
                 </p>
                 <p>Mapped the Verilog RTL to CP8D standard cells with Yosys and used OpenROAD for floorplanning,
                   placement, clock tree synthesis, routing, and parasitic extraction. The flow includes timing analysis
@@ -732,11 +731,37 @@
                   <span class="tech-tag">Verilog RTL</span>
                   <span class="tech-tag">MPW Shuttle</span>
                 </div>
+                <a href="https://github.com/aadarsh2812/Morph" target="_blank" rel="noopener"
+                  class="btn btn-primary btn-sm project-btn"><i class="fab fa-github"></i> View on GitHub</a>
               </div>
             </div>
           </div>
           <div class="resume-date text-md-right"><span class="text-primary">2026</span></div>
         </div>
+
+        <script>
+          (function () {
+            const countdown = document.getElementById('morph-countdown');
+            const date = document.getElementById('morph-shortlisting-date').dateTime;
+            const deadline = Date.parse(date + 'T00:00:00+05:30');
+
+            function updateCountdown() {
+              const seconds = Math.ceil((deadline - Date.now()) / 1000);
+              if (seconds <= 0) {
+                countdown.textContent = '';
+                return;
+              }
+
+              const days = Math.floor(seconds / 86400);
+              const hours = Math.floor(seconds / 3600) % 24;
+              const minutes = Math.floor(seconds / 60) % 60;
+              countdown.textContent = ' · ' + days + 'd ' + hours + 'h ' + minutes + 'm ' + (seconds % 60) + 's';
+              setTimeout(updateCountdown, 1000);
+            }
+
+            updateCountdown();
+          })();
+        </script>
 
         <!-- Configurable Cache Memory Subsystem -->
         <div class="resume-item project-card d-flex flex-column flex-md-row mb-5">
