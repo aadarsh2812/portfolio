@@ -22,37 +22,58 @@
   <link href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css" rel="stylesheet">
   <!-- Portfolio CSS -->
   <link href="css/style.css" rel="stylesheet">
+<link rel="stylesheet" href="landing.css">
+  <link rel="stylesheet" href="overview.css">
+  <script defer src="overview.js"></script>
 </head>
 
 <body id="page-top">
 
-  <!-- ======================== SIDE NAV ======================== -->
-  <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
-    <a class="navbar-brand js-scroll-trigger" href="#page-top">
-      <span class="d-block d-lg-none">Aadarsh K A S</span>
-      <span class="d-none d-lg-block">
-        <img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="assets/images/profile.jpeg"
-          alt="Aadarsh K A S">
-      </span>
-    </a>
-    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
-      aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav">
-        <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#about">About</a></li>
-        <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#product-work">Product Work</a></li>
-        <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#projects">Projects</a></li>
-        <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#experience">Internships</a></li>
-        <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#education">Education</a></li>
-        <!-- <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#skills">Skills</a></li> -->
-        <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#highlights">Highlights</a></li>
-        <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#recommendations">Testimonials</a></li>
-        <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#contact">Contact</a></li>
-      </ul>
+<section class="portfolio-entry" id="world" aria-labelledby="world-title">
+  <header class="entry-header">
+    <a class="entry-mark" href="#world">AK<span>.</span></a>
+    <nav class="entry-shortcuts" aria-label="Portfolio shortcuts">
+      <a href="https://github.com/aadarsh2812">GitHub <span aria-hidden="true">↗</span></a>
+      <a href="https://www.linkedin.com/in/aadarsh2812/">LinkedIn <span aria-hidden="true">↗</span></a>
+      <a href="#contact">Contact <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <div class="entry-copy">
+    <p class="entry-kicker"><span aria-hidden="true"></span> ENGINEERING PORTFOLIO</p>
+    <h1 id="world-title">Aadarsh<br>K A S<span aria-hidden="true">.</span></h1>
+    <p class="entry-intro">Turning “what if?” into something that works.</p>
+    <div class="entry-actions">
+      <a class="entry-overview entry-start" href="#world-first-site">Start Exploring <span aria-hidden="true">↗</span></a>
+      <a class="entry-overview" href="#about">Quick Overview <span aria-hidden="true">↘</span></a>
     </div>
-  </nav>
+    <a class="entry-download" href="assets/docs/resume.pdf" download="Aadarsh_KAS_Resume.pdf">Download Résumé <span aria-hidden="true">↓</span></a>
+  </div>
+  <div class="entry-map">
+    <div class="entry-map-art">
+      <img src="assets/world.svg" alt="" width="1200" height="800" fetchpriority="high">
+      <a class="entry-pin entry-pin-morph" id="world-first-site" href="#morph-lab"><span aria-hidden="true"></span>MORPH</a>
+      <a class="entry-pin entry-pin-mento" href="#mento-lab"><span aria-hidden="true"></span>MENTO</a>
+      <a class="entry-pin entry-pin-projects" href="#project-lab"><span aria-hidden="true"></span>Projects</a>
+    </div>
+  </div>
+  <footer class="entry-footer">
+    <p>CHOOSE A SITE TO EXPLORE</p>
+    <span aria-hidden="true">N ↑</span>
+  </footer>
+</section>
+
+<nav class="station-nav" aria-label="Portfolio"><a href="#world">← Map</a><a href="#about">Overview</a><a class="wide" href="#projects">Projects</a><a class="wide" href="#experience">Experience</a><a href="assets/docs/resume.pdf">Résumé</a><a class="wide" href="#contact">Contact</a><details><summary>Index +</summary><div><a href="#about">Overview</a>
+<a href="#morph-lab">Silicon lab</a>
+<a href="#mento-lab">Product studio</a>
+<a href="#project-lab">Project lab</a>
+<a href="#product-work">Product work</a>
+<a href="#projects">Projects</a>
+<a href="#experience">Internships</a>
+<a href="#education">Education</a>
+<a href="#skills">Skills</a>
+<a href="#highlights">Highlights</a>
+<a href="#recommendations">Testimonials</a>
+<a href="#contact">Contact</a></div></details></nav>
 
   <div class="container-fluid p-0">
 
@@ -61,11 +82,7 @@
       <div class="my-auto">
         <div class="about-header-row">
           <!-- Mobile Profile Image -->
-          <div class="d-block d-lg-none mb-4 text-center w-100">
-            <img class="img-fluid rounded-circle shadow-sm about-profile-img-mobile" src="assets/images/profile.jpeg"
-              alt="Aadarsh K A S"
-              style="width: 220px; height: 220px; object-fit: cover; object-position: center top; border: 4px solid var(--primary); padding: 4px; background: #fff;">
-          </div>
+          <div class="portrait"><img loading="lazy" src="assets/images/profile.jpeg" alt="Aadarsh K A S" width="320" height="400"></div>
           <div class="about-text-block">
             <h1 class="mb-0">Aadarsh <span>K A S</span></h1>
             <div class="subheading mb-2">Technical Product Builder &amp; Hardware Systems Engineer</div>
@@ -74,13 +91,9 @@
               <a href="mailto:kasaadarsh@gmail.com">kasaadarsh@gmail.com</a>
             </div>
             <p class="lead mb-3">
-              I’m a hands-on engineer who enjoys turning ideas into real, useful products. I think across both
-              engineering and product, stay curious, and like solving problems from the ground up.
+              I study Electronics Engineering with a focus on VLSI Design &amp; Technology at Rajalakshmi Institute of Technology in Chennai. I designed MORPH, a multiply-accumulate coprocessor, and worked with my team on MENTO, a wearable for athletes.
             </p>
-            <p class="lead mb-4 font-italic" style="color: var(--primary); font-size: 1.05rem; font-weight: 500;">
-              &ldquo;I make product decisions grounded in what's actually buildable &mdash; from sensor selection and
-              embedded firmware to RTL and silicon constraints.&rdquo;
-            </p>
+            <div class="lab-links"><a href="#morph-lab">Inspect MORPH ↗</a><a href="#mento-lab">Explore MENTO ↗</a><a href="#project-lab">Try the demos ↗</a></div>
             <div class="proof-strip mb-4">
               <span class="proof-badge"><i class="fas fa-comments"></i> 130+ Stakeholder Interviews</span>
               <span class="proof-badge"><i class="fas fa-stopwatch"></i> 10+ Hrs Field Data</span>
@@ -118,6 +131,444 @@
         </div>
       </div>
     </section>
+<section id="morph-lab" aria-labelledby="ml-title">
+<style>
+#morph-lab{background:#062c31;color:#fff5db;padding:clamp(24px,6vw,96px) 6%;line-height:1.6;scroll-margin-top:6rem}
+#morph-lab .ml-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:5vw;max-width:1240px;margin:auto}
+#morph-lab .ml-grid>*{min-width:0}
+#morph-lab h2{font:normal clamp(44px,7vw,96px)/1 Georgia,serif;color:inherit;margin:12px 0}
+#morph-lab :is(p,summary,label,output){color:inherit;font-size:1rem;display:block;margin:1em 0}
+#morph-lab :is(a,strong,summary){color:#ffca76}
+#morph-lab summary{cursor:pointer;display:list-item}
+#morph-lab :is(button,select){font:inherit;color:#072c30;background:#ffca76;padding:8px 14px;min-height:44px;cursor:pointer;border:0;max-width:100%;border-radius:3px}
+#morph-lab :focus-visible{outline:3px solid white;outline-offset:4px}
+#morph-lab .ml-view{overflow:auto;aspect-ratio:1;max-width:100%;background:#04191c}
+#morph-lab img{display:block;width:100%;height:auto;max-width:none}
+#morph-lab output{font-family:monospace;border-block:1px solid #568185;padding:14px 0;white-space:pre-line}
+@media(max-width:800px){#morph-lab .ml-grid{grid-template-columns:1fr}}
+</style>
+<div class="ml-grid">
+<div>
+<strong>SILICON LAB &nbsp; / &nbsp; OS0001</strong>
+<h2 id="ml-title">MORPH</h2>
+<p>Two signed products per START. Each lane pairs an 8-bit sample with a 4-bit weight. Four commands cover an eight-tap filter, with the host supplying the samples and every clock edge over SPI.</p>
+<div class="ml-view" tabindex="0" role="region" aria-label="Scrollable MORPH layout">
+<img loading="lazy" src="assets/morph-die.png" alt="Annotated KLayout export of the 3 mm square MORPH die with its core and I/O pads">
+</div>
+<label hidden style="display:none">Layout zoom <select aria-label="Layout zoom"><option>1×</option><option>2×</option><option>4×</option><option>6×</option></select></label>
+<a href="https://github.com/aadarsh2812/Morph/blob/main/deliverables/gds/OS0001_MORPH_05122026_V0.gds">Inspect V0 GDS ↗</a> · SCL 0.8 µm CP8D
+</div>
+<div>
+<strong>REPLAY THE RTL TESTBENCH</strong>
+<p>The first rising edge after START stores the lane sum. The second adds it to the accumulator. Stop SCLK and the pipeline waits, even with the chip deselected.</p>
+<div hidden data-replay>
+<label>Stress test <select aria-label="Stress test"></select></label>
+<output aria-live="polite"></output>
+<button type="button">Next rising edge</button>
+</div>
+<p>Recorded from <a href="https://github.com/aadarsh2812/Morph/blob/main/tb/tb_morph_stress.v">tb_morph_stress.v</a> running against <a href="https://github.com/aadarsh2812/Morph/blob/main/rtl/morph_top.v">morph_top.v</a>. The layout is a static KLayout export. The replay shows RTL registers only.</p>
+<details><summary>SPI Mode 0 and register map</summary>
+<p>Send opcode (02 write, 03 read), address and data as three bytes in hex. Deselect to reset the parser between transactions. MISO updates on falling edges and stays driven when deselected.</p>
+<p>10–13 hold A0, W0, A1 and W1. Write 01 to CONTROL (00) to start or 02 to clear. STATUS (01) reports busy and done. Read 20–23 most significant byte first for the 32-bit result.</p></details>
+<details><summary>From logic to layout</summary>
+<p>A 13-bit ripple adder combines the products. Registering its sum separates that path from the 32-bit addition. The documented Yosys and OpenROAD run mapped 1,325 cells at 49.12% placement utilization. At the 10 MHz target, MAX setup and hold slack were +35.05 ns and +0.27 ns.</p>
+<p>The <a href="https://github.com/aadarsh2812/Morph/blob/main/deliverables/logs/08_rcx.log">archived extraction</a> recorded 1,517 nets. A separate <a href="https://github.com/aadarsh2812/Morph/blob/main/reports/08_physical_verification.txt">local run</a> reported zero DRC violations and matching full-chip LVS. Reset release and foundry antenna checks remain open. The <a href="https://github.com/aadarsh2812/Morph/blob/main/docs/V0-HANDOFF.md">V0 submission</a> still needs its own final grid audit.</p></details>
+</div></div>
+<script>
+(()=>{
+const lab=document.getElementById('morph-lab');
+const [zoom,test]=lab.querySelectorAll('select');
+const view=lab.querySelector('.ml-view'), image=view.querySelector('img');
+zoom.parentElement.hidden=false;
+zoom.parentElement.style.display='';
+zoom.onchange=()=>{
+ image.style.width=parseInt(zoom.value,10)*100+'%';
+ view.scrollLeft=(view.scrollWidth-view.clientWidth)/2;
+ view.scrollTop=(view.scrollHeight-view.clientHeight)/2;
+};
+// Samples 2 ns after START commit and each following rising edge in the stress bench.
+// A0, W0, A1, W1, partial_sum_reg, accumulator_reg, mac_state, done_reg
+const frames=[[-128,-8,-128,-8,0,0,1,0],[-128,-8,-128,-8,2048,0,2,0],[-128,-8,-128,-8,2048,2048,0,1],[127,-8,127,-8,2048,0,1,0],[127,-8,127,-8,-2032,0,2,0],[127,-8,127,-8,-2032,-2032,0,1],[-128,7,127,-8,-2032,0,1,0],[-128,7,127,-8,-1912,0,2,0],[-128,7,127,-8,-1912,-1912,0,1],[127,7,127,7,-1912,0,1,0],[127,7,127,7,1778,0,2,0],[127,7,127,7,1778,1778,0,1],[2,3,3,7,1778,0,1,0],[2,3,3,7,27,0,2,0],[2,3,3,7,27,27,0,1],[-1,-1,-2,3,27,0,1,0],[-1,-1,-2,3,-5,0,2,0],[-1,-1,-2,3,-5,-5,0,1],[0,0,0,0,-5,0,1,0],[0,0,0,0,0,0,2,0],[0,0,0,0,0,0,0,1],[127,7,90,0,0,0,1,0],[127,7,90,0,889,0,2,0],[127,7,90,0,889,889,0,1],[127,7,-127,7,889,0,1,0],[127,7,-127,7,0,0,2,0],[127,7,-127,7,0,0,0,1],[1,-8,1,7,0,0,1,0],[1,-8,1,7,-1,0,2,0],[1,-8,1,7,-1,-1,0,1],[-1,-1,1,7,-1,0,1,0],[-1,-1,1,7,8,0,2,0],[-1,-1,1,7,8,8,0,1],[-128,-8,127,1,8,0,1,0],[-128,-8,127,1,1151,0,2,0],[-128,-8,127,1,1151,1151,0,1],[85,7,-86,7,1151,0,1,0],[85,7,-86,7,-7,0,2,0],[85,7,-86,7,-7,-7,0,1],[-128,-8,127,-8,-7,0,1,0],[-128,-8,127,-8,8,0,2,0],[-128,-8,127,-8,8,8,0,1],[1,1,2,2,8,0,1,0],[1,1,2,2,5,0,2,0],[1,1,2,2,5,5,0,1],[3,4,5,2,5,5,1,0],[3,4,5,2,22,5,2,0],[3,4,5,2,22,27,0,1]];
+const button=lab.querySelector('button');
+let edge=0;
+for(let i=0;i<frames.length;i+=3){
+ test.add(new Option(i===45?'Accumulation · 5 + 22':i===42?'Accumulation · first pair':'Vector '+(i/3+1),i));
+}
+test.value='45';
+function draw(){
+ const [a,w,b,v,sum,acc,state,done]=frames[Number(test.value)+edge];
+ lab.querySelector('output').textContent=[
+ ['START','Edge 1','Edge 2'][edge]+'  /  '+['Idle','Stage 1','Stage 2'][state],
+ 'Inputs   ('+a+' × '+w+') + ('+b+' × '+v+')',
+ 'Sum register   '+sum,
+ 'Accumulator    '+acc,
+ 'Busy '+Number(state!==0)+'    Done '+done
+ ].join('\n');
+ button.textContent=edge===2?'Replay from START':'Next rising edge';
+}
+button.onclick=()=>{edge=(edge+1)%3;draw()};
+test.onchange=()=>{edge=0;draw()};
+draw();
+lab.querySelector('[data-replay]').hidden=false;
+})();
+</script>
+</section>
+
+<section id="mento-lab" aria-labelledby="mento-title">
+<style>
+#mento-lab{--ink:#102d2f;--paper:#f4efdf;--amber:#f2bd68;background:var(--paper);color:var(--ink);padding:clamp(1.2rem,5vw,4rem);scroll-margin-top:5rem}
+#mento-lab *{box-sizing:border-box}
+#mento-lab .ml-wrap{max-width:72rem;margin:auto}
+#mento-lab h2,#mento-lab h3,#mento-lab h4{color:inherit;letter-spacing:normal;text-transform:none}
+#mento-lab h2{font:normal clamp(3rem,9vw,7rem)/.95 Georgia,serif;margin:.2em 0}
+#mento-lab h3{font:normal clamp(1.7rem,4vw,3rem)/1.1 Georgia,serif;margin:0 0 .5rem}
+#mento-lab h4{font-size:1rem;margin:.5rem 0}
+#mento-lab p{max-width:70ch;margin:.55rem 0 1rem;line-height:1.6}
+#mento-lab .ml-kicker{letter-spacing:.14em;text-transform:uppercase;font:600 .8rem/1.5 system-ui,sans-serif}
+#mento-lab .ml-hero,#mento-lab .ml-console{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1rem,4vw,3rem);align-items:center}
+#mento-lab .ml-hero img{width:100%;max-height:25rem;object-fit:contain;background:#112e30}
+#mento-lab figure{margin:0}
+#mento-lab figcaption{font-size:.85rem;margin-top:.5rem}
+#mento-lab .ml-row{padding:1.8rem 0;border-top:1px solid #9ca8a0}
+#mento-lab .ml-console[hidden]{display:none}
+#mento-lab .ml-console{align-items:start;background:#0c272a;color:#f4efdf;padding:clamp(1rem,3vw,2rem);margin:2rem 0}
+#mento-lab .ml-console h3{color:var(--amber)}
+#mento-lab .ml-controls{display:flex;flex-wrap:wrap;gap:.5rem}
+#mento-lab button,#mento-lab select{font:inherit;padding:.45rem .65rem;background:#173a3c;color:#fff;border:1px solid #a9b8ac;border-radius:.2rem;min-height:44px}
+#mento-lab button[aria-pressed="true"]{background:var(--amber);color:var(--ink);border-color:var(--amber)}
+#mento-lab :focus-visible{outline:3px solid #b56c10;outline-offset:3px}
+#mento-lab canvas{display:block;width:100%;height:auto;background:#102f32;border:1px solid #547072;margin:.6rem 0}
+#mento-lab input[type="range"]{width:100%;accent-color:var(--amber);min-height:44px}
+#mento-lab a{color:#285747;text-decoration:underline;text-underline-offset:.15em}
+#mento-lab label{display:block;margin:.7rem 0 .2rem}
+#mento-lab .ml-flow{color:var(--amber);font-size:.9rem}
+#mento-lab .ml-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;padding:0;list-style-position:inside}
+#mento-lab .ml-steps li::marker{color:#34604f}
+@media(max-width:720px){#mento-lab .ml-hero,#mento-lab .ml-console,#mento-lab .ml-steps{grid-template-columns:1fr}}
+</style>
+<div class="ml-wrap">
+<header class="ml-hero">
+<div>
+<p class="ml-kicker">Product case study · Team Atomic Minds</p>
+<h2 id="mento-title">MENTO Band</h2>
+<p>A two-node wearable prototype for collecting movement and physiological signals during athletic training. The team used basketball drills to test whether the hardware and telemetry pipeline worked on court.</p>
+</div>
+<figure>
+<img src="assets/projects/mento/thumb.png" alt="Working MENTO wearable prototype with on-device display" loading="lazy" decoding="async">
+<figcaption>V3 wearable prototype and on-device display.</figcaption>
+</figure>
+</header>
+<div class="ml-console" data-mento-controls hidden>
+<div>
+<h3>Wearable explorer</h3>
+<p>Select a node and rotate the schematic body. Markers indicate the two documented wear locations.</p>
+<div class="ml-controls" aria-label="Wearable node">
+<button type="button" data-node="chest" aria-pressed="true">Chest node</button>
+<button type="button" data-node="wrist" aria-pressed="false">Wrist node</button>
+</div>
+<canvas width="480" height="400" data-mento-body role="img" aria-label="Schematic 3D body with chest and wrist nodes">MENTO uses chest and wrist nodes.</canvas>
+<label for="mento-rotation">Body rotation</label>
+<input id="mento-rotation" type="range" min="-180" max="180" value="15">
+<p data-mento-node aria-live="polite">Chest node selected. The original chest-only strap evolved into a modular two-node system.</p>
+</div>
+<div>
+<h3>Signal replay</h3>
+<p>Simulated training session. Waveforms and packet events are synthetic.</p>
+<label for="mento-signal">Signal channel</label>
+<select id="mento-signal">
+<option value="emg">EMG</option><option value="gsr">GSR (illustrative channel)</option>
+<option value="imu">IMU</option><option value="ecg">ECG</option><option value="hr">Heart rate</option><option value="spo2">SpO₂</option>
+</select>
+<p data-mento-description></p>
+<canvas width="480" height="155" data-mento-plot role="img" aria-label="Simulated signal trace">Synthetic trace for the selected channel.</canvas>
+<label for="mento-replay">Session time (seconds)</label>
+<input id="mento-replay" type="range" min="0" max="30" value="12">
+<p class="ml-flow">Acquire → filter → synchronize nodes → transmit → record and display</p>
+<p data-mento-packet aria-live="polite"></p>
+</div>
+</div>
+<article class="ml-row">
+<h3>Discovery on the court</h3>
+<p>The team set out to understand how training staff could recognize local muscle fatigue during a session. The portfolio records 130+ stakeholder interviews across athletes, coaches, physiotherapists and doctors. Field discovery included a local basketball club’s 10-player roster, its head coach and physiotherapist, and doctors from RMC.</p>
+<p>Players wanted freedom of movement. Coaches needed a workflow that fit into a live session. Physiotherapists wanted interpretable kinetic telemetry. These needs made fit, minimal interruption and interpretation central product requirements.</p>
+<p>The initial chest-only strap gave way to chest and wrist modules to address motion artifacts during sprint and jump drills. The product expanded from an athlete-facing concept to a shared workflow for coaches managing load and physiotherapists interpreting fatigue. The team narrowed its technical focus to target-body analysis and identified return-to-play tracking as a future application.</p>
+</article>
+<article class="ml-row">
+<h3>From breadboard to wearable</h3>
+<ol class="ml-steps">
+<li><h4>V1 · Lab bench rig</h4><p>A wired multi-sensor breadboard let the team check basic analog signal fidelity for ECG and EMG acquisition.</p></li>
+<li><h4>V2 · Connected prototype</h4><p>Dual ESP32 nodes streamed packetized signals through a BLE/Wi-Fi telemetry pipeline to a Flutter app and Firebase.</p></li>
+<li><h4>V3 · Wearable MVP</h4><p>Modular 3D-printed enclosures, elastic bands and low-latency on-device filtering prepared the prototype for court trials.</p></li>
+</ol>
+<p>The documented court capture included ECG, EMG, IMU motion, heart rate, pressure, temperature and SpO₂. Sensor pinouts and per-node channel assignments are unavailable in the published project summary.</p>
+</article>
+<article class="ml-row">
+<h3>What the field trials established</h3>
+<p>The portfolio reports 10+ hours of continuous multimodal telemetry from three active players in drills and scrimmages. The wider club had ten players. The trials demonstrated live wearable acquisition, with false-positive and false-negative rates still to be benchmarked.</p>
+<p>The next validation steps are broader longitudinal cohorts, testing across sports and formal studies of rehabilitation efficacy. Recorded session traces and labeled clinical outcomes are unavailable here.</p>
+</article>
+<article class="ml-row">
+<h3>Commercial hypotheses</h3>
+<p>A proposed first customer is a team or training institution that can use one system across athletes, coaches and physiotherapists. A hardware purchase with an optional team software subscription would let the team test whether session history and shared review justify recurring spend. Individual athletes and rehabilitation providers are additional segments to evaluate.</p>
+<p>Market sizing would start with eligible training organizations, narrow to those the team can serve and estimate the share it could reach through pilots. Pricing and comparisons with general-purpose wearables and standalone sensors still need buyer interviews and market data.</p>
+</article>
+<article class="ml-row">
+<h3>Contributions and recognition</h3>
+<p>I pitched and prototyped MENTO with Team Atomic Minds during the SIH hardware grand finale and helped present the product at IIT PALS InnoWAH! and the Anna Incubator pitch fest.</p>
+<ul>
+<li>Smart India Hackathon 2025 Hardware Edition · National Grand Finalist, top five at LPU. <a href="assets/projects/mento/screenshot.png">Grand Finale Chronicle</a></li>
+<li>IIT PALS InnoWAH! 2025–26 · National Runner-up.</li>
+<li>Anna Incubator × IIT PALS Pitch Fest 2026 · Shared second runner-up. <a href="https://www.dinamalar.com/news/kalvimalar-news-en/aic-anna-incubator-and-pals-conclude-pitch-fest-2026/61436">Dinamalar coverage</a></li>
+</ul>
+<p><a href="https://iit-pals.vercel.app/#demo">Team product demo</a></p>
+</article>
+</div>
+<script>
+(() => {
+  const lab = document.getElementById('mento-lab');
+  const controls = lab.querySelector('[data-mento-controls]');
+  const body = lab.querySelector('[data-mento-body]').getContext('2d');
+  const plot = lab.querySelector('[data-mento-plot]').getContext('2d');
+  if (!body || !plot) return;
+  controls.hidden = false;
+  const rotation = lab.querySelector('#mento-rotation');
+  const replay = lab.querySelector('#mento-replay');
+  const signal = lab.querySelector('#mento-signal');
+  const nodes = [...lab.querySelectorAll('[data-node]')];
+  const nodeText = lab.querySelector('[data-mento-node]');
+  const channels = {
+    emg: ['Electrodes capture electrical activity from muscle. The model shows stronger bursts during the exercise interval.', (t, effort) => Math.sin(t * 38) * Math.sin(t * 17) * effort],
+    gsr: ['Skin conductance reflects changes in electrical conductivity. The public court trial summary does not list GSR among the captured channels.', t => .55 * Math.sin(t * .27)],
+    imu: ['An inertial sensor tracks movement. Repeating oscillations here represent a sequence of drills.', (t, effort) => Math.sin(t * 5) * effort],
+    ecg: ['ECG records electrical activity from the heart. The repeated peaks here illustrate beat timing.', t => Math.pow(Math.max(0, Math.cos(t * 11)), 24) * .82],
+    hr: ['Heart rate summarizes beat timing. This illustration rises during exertion and falls during recovery.', (t, effort) => effort * .7 + Math.sin(t * .9) * .04],
+    spo2: ['SpO₂ is an estimate of peripheral oxygen saturation. This synthetic trace uses a narrow range of variation.', t => .26 + .07 * Math.sin(t * .48)]
+  };
+  const segments = [
+    [0, 74, 0, 27, 33, 23], [0, 111, 0, 12, 17, 13],
+    [0, 151, 0, 44, 45, 26], [0, 198, 0, 31, 34, 21],
+    [-49, 153, 0, 14, 37, 14], [49, 153, 0, 14, 37, 14],
+    [-58, 207, 1, 12, 32, 12], [58, 207, 1, 12, 32, 12],
+    [-59, 238, 1, 11, 18, 9], [59, 238, 1, 11, 18, 9],
+    [-21, 252, 0, 18, 43, 17], [21, 252, 0, 18, 43, 17],
+    [-23, 317, 0, 13, 41, 13], [23, 317, 0, 13, 41, 13],
+    [-23, 358, 7, 14, 10, 22], [23, 358, 7, 14, 10, 22]
+  ];
+  let selected = 'chest';
+
+  function drawBody() {
+    const angle = Number(rotation.value) * Math.PI / 180;
+    const sine = Math.sin(angle);
+    const cosine = Math.cos(angle);
+    const project = (x, y, z) => [240 + x * cosine + z * sine, y, z * cosine - x * sine];
+    body.clearRect(0, 0, 480, 400);
+    body.strokeStyle = '#2a5051';
+    body.beginPath();
+    body.moveTo(240, 24);
+    body.lineTo(240, 376);
+    body.moveTo(68, 373);
+    body.lineTo(412, 373);
+    body.stroke();
+
+    const shapes = segments.map(([x, y, z, width, height, depth]) => {
+      const [left, top, order] = project(x, y, z);
+      return {left, top, order, width: Math.hypot(width * cosine, depth * sine), height};
+    });
+    const markers = [['chest', 0, 150, 26], ['wrist', 59, 225, 13]].map(([name, x, y, z]) => {
+      const [left, top, order] = project(x, y, z);
+      return {name, left, top, order: order + 2};
+    });
+    for (const shape of [...shapes, ...markers].sort((a, b) => a.order - b.order)) {
+      body.beginPath();
+      if (shape.name) {
+        body.arc(shape.left, shape.top, shape.name === selected ? 10 : 6, 0, Math.PI * 2);
+        body.fillStyle = shape.name === selected ? '#f2bd68' : '#f4efdf';
+      } else {
+        body.ellipse(shape.left, shape.top, shape.width, shape.height, 0, 0, Math.PI * 2);
+        const shade = body.createLinearGradient(shape.left - shape.width, 0, shape.left + shape.width, 0);
+        shade.addColorStop(0, '#284d4e');
+        shade.addColorStop(.48, '#769a92');
+        shade.addColorStop(1, '#345656');
+        body.fillStyle = shade;
+      }
+      body.fill();
+    }
+  }
+
+  function drawPlot() {
+    const time = Number(replay.value);
+    const [description, sample] = channels[signal.value];
+    lab.querySelector('[data-mento-description]').textContent = description;
+    const phase = time < 8 ? 'Warm-up' : time < 22 ? 'Drills' : 'Recovery';
+    lab.querySelector('[data-mento-packet]').textContent =
+      phase + ' · ' + time + ' s · Example BLE packets aligned to the same session timestamp and shown in the app.';
+    plot.canvas.setAttribute('aria-label', 'Simulated ' + signal.selectedOptions[0].textContent + ' trace through second ' + time);
+    plot.clearRect(0, 0, 480, 155);
+    plot.strokeStyle = '#385f60';
+    plot.beginPath();
+    for (let y = 25; y < 150; y += 25) {
+      plot.moveTo(0, y);
+      plot.lineTo(480, y);
+    }
+    plot.stroke();
+    plot.strokeStyle = '#f2bd68';
+    plot.lineWidth = 2;
+    plot.beginPath();
+    for (let x = 0; x <= 480; x += 2) {
+      const t = Math.max(0, time - 6 + x / 80);
+      const effort = t < 8 ? .25 : t < 22 ? .85 : Math.max(.25, .85 - (t - 22) * .075);
+      const y = 80 - 60 * sample(t, effort);
+      if (x === 0) plot.moveTo(x, y);
+      else plot.lineTo(x, y);
+    }
+    plot.stroke();
+  }
+
+  nodes.forEach(button => button.addEventListener('click', () => {
+    selected = button.dataset.node;
+    nodes.forEach(node => node.setAttribute('aria-pressed', String(node === button)));
+    nodeText.textContent = selected === 'chest'
+      ? 'Chest node selected. The original chest-only strap evolved into a modular two-node system.'
+      : 'Wrist node selected. Adding a second wear location separated part of the telemetry from the chest strap.';
+    drawBody();
+  }));
+  rotation.addEventListener('input', drawBody);
+  signal.addEventListener('change', drawPlot);
+  replay.addEventListener('input', drawPlot);
+  drawBody();
+  drawPlot();
+})();
+</script>
+</section>
+
+<section id="project-lab" aria-labelledby="pl-title">
+<style>
+#project-lab{background:#102a2d;color:#f3eedf;padding:clamp(24px,5vw,72px);font:16px/1.55 system-ui,sans-serif;scroll-margin-top:72px}
+#project-lab *{box-sizing:border-box}
+#project-lab .pl-wrap{max-width:1100px;margin:auto}
+#project-lab h2,#project-lab h3{font-family:Georgia,serif;color:inherit;font-weight:400;text-transform:none;letter-spacing:normal}
+#project-lab h2{font-size:clamp(2rem,5vw,4rem);margin:0 0 8px}
+#project-lab h3{font-size:2rem;margin:12px 0}
+#project-lab .pl-kicker{color:#efbc67;text-transform:uppercase;letter-spacing:.16em;font-size:.75rem;font-weight:700}
+#project-lab .pl-nav{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0}
+#project-lab button,#project-lab select,#project-lab input{font:inherit;color:inherit;background:#18373a;border:1px solid #557174;border-radius:4px;padding:9px 13px}
+#project-lab button{cursor:pointer}
+#project-lab button[aria-pressed=true]{background:#efbc67;color:#102a2d;border-color:#efbc67}
+#project-lab :focus-visible{outline:3px solid #efbc67;outline-offset:3px}
+#project-lab a{color:#efbc67;text-decoration:underline}
+#project-lab .pl-panel{border-top:1px solid #557174;padding-top:18px}
+#project-lab .pl-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:12px 0}
+#project-lab .pl-box{background:#18373a;border:1px solid #557174;padding:14px;border-radius:4px;margin:12px 0}
+#project-lab .pl-mono{font: .9rem/1.6 ui-monospace,monospace;color:#efbc67;overflow-wrap:anywhere}
+#project-lab .pl-note{color:#c1d0c8;font-size:.9rem}
+#project-lab [hidden]{display:none!important}
+#project-lab table{width:100%;border-collapse:collapse;color:inherit}
+#project-lab td,#project-lab th{text-align:left;border-bottom:1px solid #557174;padding:7px}
+#project-lab canvas{width:100%;max-width:640px;display:block;border:1px solid #557174;background:#0b2022;touch-action:none}
+</style>
+<div class="pl-wrap">
+<div class="pl-kicker">Project laboratory · Interactive studies</div>
+<h2 id="pl-title">Explore the work</h2>
+<p>Inspect the mechanics behind four projects. Select a study to explore its evidence and limitations.</p>
+<div class="pl-nav" aria-label="Choose a project">
+<button type="button" data-pl="pong" aria-pressed="true">FPGA Pong</button>
+<button type="button" data-pl="cache" aria-pressed="false">Cache memory</button>
+<button type="button" data-pl="sleep" aria-pressed="false">Sleep staging</button>
+<button type="button" data-pl="parcel" aria-pressed="false">Parcel tracking</button>
+</div>
+<div class="pl-panel" data-pl-panel="pong">
+<div class="pl-kicker">Digital hardware · Browser recreation</div>
+<h3>VGA Pong on FPGA</h3>
+<p>Two-player Pong implemented in Verilog on the Altera DE2 Cyclone II. The browser game below recreates the interaction; it does not run the FPGA RTL.</p>
+<canvas id="pl-pong" width="640" height="360" tabindex="0" aria-label="Pong game. Use W and S for left paddle, up and down arrows for right paddle. Touch and drag on either side."></canvas>
+<div class="pl-row"><button type="button" id="pl-play">Start game</button><button type="button" id="pl-reset">Reset</button></div>
+<p class="pl-note">Focus the court to use W/S and ↑/↓. On touch screens, drag on either half. First to 7 wins.</p>
+<div class="pl-box"><div class="pl-kicker">RTL signal path</div><p class="pl-mono">50 MHz → pixel enable → H/V counters → pixel renderer → VGA RGB + sync</p><p>Input debounce feeds the game logic FSM, which updates paddle, ball and score state on a frame tick. The RTL uses horizontal totals of 800 pixels and vertical totals of 525 lines. KEY[0]/KEY[1] move player 1 down/up and KEY[2]/KEY[3] move player 2 down/up. The renderer uses that state with the current pixel coordinates. The design targets 640 × 480 at 60 Hz with a 25 MHz pixel enable. Collision checks compare ball and paddle positions. Resource utilization depends on the Quartus compilation report; no resource count is supplied here.</p></div>
+<a href="https://github.com/aadarsh2812/Vga_Pong_Game">Read the RTL and hardware documentation ↗</a>
+</div>
+<div class="pl-panel" data-pl-panel="cache" hidden>
+<div class="pl-kicker">Memory architecture · Behavioral model</div>
+<h3>Parameterized cache</h3>
+<p>The default RTL is a blocking, direct-mapped L1 cache with write-back and write-allocate. This teaching model uses the documented default geometry and aligned word accesses.</p>
+<form id="pl-cache-form" class="pl-row">
+<label>Byte address <input id="pl-address" value="0x00000000" required size="13"></label>
+<label>Operation <select id="pl-op"><option value="read">Read</option><option value="write">Write</option></select></label>
+<label>Write word <input id="pl-word" value="0x00000001" size="12"></label>
+<button type="submit">Access</button><button type="button" id="pl-clear">Clear model</button>
+</form>
+<p class="pl-note">Try 0x0, 0x4, then 0x200. Addresses 0x0 and 0x200 conflict at index 0. The model starts with zero-filled backing memory.</p>
+<div class="pl-box"><div class="pl-kicker">Address decomposition</div><div id="pl-fields" class="pl-mono">Tag [31:9] · Index [8:5] · Offset [4:0]</div></div>
+<div class="pl-box" role="status" id="pl-result">No accesses yet.</div>
+<div class="pl-box"><div class="pl-kicker">Controller path</div><p id="pl-path" class="pl-mono">Request → TAG_CHECK</p><p class="pl-note">Abstract transaction path. RTL handshakes and cycle timing are not simulated.</p></div>
+<div class="pl-box"><div class="pl-kicker">Resident lines</div><table><thead><tr><th>Index</th><th>Tag</th><th>State</th><th>Words</th></tr></thead><tbody id="pl-lines"><tr><td colspan="4">All lines invalid</td></tr></tbody></table></div>
+<a href="https://github.com/aadarsh2812/Parameterized-Cache-Memory-Subsystem">Read RTL and testbench documentation ↗</a>
+</div>
+<div class="pl-panel" data-pl-panel="sleep" hidden>
+<div class="pl-kicker">Research · Evidence overview</div><h3>Sleep staging research</h3>
+<p>Explore the research questions and evaluation vocabulary. No training logs, signal recordings or validated model results are included in the supplied portfolio evidence.</p>
+<div class="pl-row"><button type="button" data-study="signal" aria-pressed="true">Signals</button><button type="button" data-study="data" aria-pressed="false">Datasets</button><button type="button" data-study="models" aria-pressed="false">Models</button><button type="button" data-study="eval" aria-pressed="false">Evaluation</button><button type="button" data-study="hardware" aria-pressed="false">Hardware</button></div>
+<div class="pl-box" id="pl-study" aria-live="polite"><strong>EEG and annotations</strong><p>EEG records electrical activity over time. Sleep-stage annotations provide reference labels for segments used in classification. A recorded signal is required for a genuine signal explorer.</p></div>
+</div>
+<div class="pl-panel" data-pl-panel="parcel" hidden>
+<div class="pl-kicker">Logistics · Demonstration</div><h3>RFID and computer vision parcel tracking</h3>
+<p>The portfolio records a presentation at UPS India Technology Center’s Founders Day 2025. The workflow below explains the project concept. Deployment and operational performance are unverified.</p>
+<div class="pl-row"><button type="button" data-flow="0" aria-pressed="true">01 Identify</button><button type="button" data-flow="1" aria-pressed="false">02 Observe</button><button type="button" data-flow="2" aria-pressed="false">03 Track</button></div>
+<div class="pl-box" id="pl-flow" aria-live="polite"><strong>Parcel identification</strong><p>RFID provides a tag identifier associated with a parcel. The exact tag format and reader configuration are not documented here.</p></div>
+</div>
+</div>
+<script>
+(function(){
+const root=document.getElementById('project-lab');
+const $=s=>root.querySelector(s);
+const all=s=>Array.from(root.querySelectorAll(s));
+let active='pong',running=false,keys=new Set(),frame=0,last=0;
+const canvas=$('#pl-pong'),ctx=canvas.getContext('2d');
+let p;
+function reset(){running=false;keys.clear();cancelAnimationFrame(frame);last=0;p={left:135,right:135,x:320,y:180,vx:240,vy:130,a:0,b:0};$('#pl-play').textContent='Start game';draw()}
+function draw(){ctx.fillStyle='#0b2022';ctx.fillRect(0,0,640,360);ctx.fillStyle='#557174';for(let y=0;y<360;y+=20)ctx.fillRect(319,y,2,10);ctx.fillStyle='#f3eedf';ctx.fillRect(14,p.left,10,90);ctx.fillRect(616,p.right,10,90);ctx.fillStyle='#efbc67';ctx.fillRect(p.x-5,p.y-5,10,10);ctx.font='bold 24px monospace';ctx.fillText(p.a,270,34);ctx.fillText(p.b,355,34)}
+function tick(t){if(!running)return;let dt=last?Math.min((t-last)/1000,.035):0;last=t;
+let clamp=v=>Math.max(0,Math.min(270,v));
+p.left=clamp(p.left+((keys.has('s')?1:0)-(keys.has('w')?1:0))*360*dt);
+p.right=clamp(p.right+((keys.has('arrowdown')?1:0)-(keys.has('arrowup')?1:0))*360*dt);
+p.x+=p.vx*dt;p.y+=p.vy*dt;
+if(p.y<5||p.y>355){p.y=Math.max(5,Math.min(355,p.y));p.vy*=-1}
+if(p.vx<0&&p.x<=29&&p.x>=14&&p.y>=p.left-5&&p.y<=p.left+95){p.x=29;p.vx=Math.abs(p.vx)}
+if(p.vx>0&&p.x>=611&&p.x<=626&&p.y>=p.right-5&&p.y<=p.right+95){p.x=611;p.vx=-Math.abs(p.vx)}
+if(p.x<0||p.x>640){if(p.x<0)p.b++;else p.a++;p.x=320;p.y=180;p.vx=p.a>p.b?-240:240;if(p.a===7||p.b===7){running=false;$('#pl-play').textContent='New game'}}
+draw();if(running)frame=requestAnimationFrame(tick)}
+$('#pl-play').onclick=()=>{if(running){running=false;cancelAnimationFrame(frame);$('#pl-play').textContent='Resume';return}if(p.a===7||p.b===7)reset();canvas.focus({preventScroll:true});running=true;last=0;$('#pl-play').textContent='Pause';frame=requestAnimationFrame(tick)};
+$('#pl-reset').onclick=reset;
+function pauseGame(){keys.clear();if(running)$('#pl-play').click()}
+window.addEventListener('hashchange',pauseGame);
+window.addEventListener('blur',pauseGame);
+canvas.addEventListener('keydown',e=>{let k=e.key.toLowerCase();if(['w','s','arrowup','arrowdown'].includes(k)){e.preventDefault();keys.add(k)}});
+window.addEventListener('keyup',e=>keys.delete(e.key.toLowerCase()));
+canvas.addEventListener('blur',()=>keys.clear());
+function touch(e){let r=canvas.getBoundingClientRect(),y=(e.clientY-r.top)*360/r.height-45;let v=Math.max(0,Math.min(270,y));if((e.clientX-r.left)<r.width/2)p.left=v;else p.right=v;draw()}
+canvas.addEventListener('pointerdown',e=>{canvas.setPointerCapture(e.pointerId);touch(e)});
+canvas.addEventListener('pointermove',e=>{if(canvas.hasPointerCapture(e.pointerId))touch(e)});
+all('[data-pl]').forEach(b=>b.onclick=()=>{active=b.dataset.pl;all('[data-pl]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));all('[data-pl-panel]').forEach(x=>x.hidden=x.dataset.plPanel!==active);if(active!=='pong'&&running)$('#pl-play').click()});
+reset();
+let lines=Array(16).fill(null),mem=new Map();
+const hex=n=>'0x'+(n>>>0).toString(16).toUpperCase().padStart(8,'0');
+function render(){let body=$('#pl-lines');body.innerHTML='';lines.forEach((l,i)=>{if(!l)return;let tr=document.createElement('tr');[i,hex(l.tag),l.dirty?'Valid, dirty':'Valid, clean',l.words.map(hex).join(' ')].forEach(v=>{let td=document.createElement('td');td.textContent=v;tr.append(td)});body.append(tr)});if(!body.children.length)body.innerHTML='<tr><td colspan="4">All lines invalid</td></tr>'}
+function parse(s){if(!/^(0x[0-9a-f]+|[0-9]+)$/i.test(s.trim()))return null;let n=Number(s);return Number.isSafeInteger(n)&&n>=0&&n<=0xffffffff?n:null}
+$('#pl-cache-form').onsubmit=e=>{e.preventDefault();let a=parse($('#pl-address').value),op=$('#pl-op').value,w=parse($('#pl-word').value);if(a===null||a%4!==0||(op==='write'&&w===null)){$('#pl-result').textContent='Enter an aligned 32-bit address and, for writes, a valid 32-bit word.';return}
+let tag=a>>>9,i=(a>>>5)&15,offset=a&31,slot=offset>>>2,l=lines[i],hit=!!l&&l.tag===tag,path=['IDLE','TAG_CHECK','LOOKUP_WAIT'],evict='';
+$('#pl-fields').textContent='Tag '+hex(tag)+' · Index '+i+' · Byte offset '+offset+' · Word '+slot;
+if(!hit){if(l&&l.dirty){let base=((l.tag<<9)>>>0)+i*32;l.words.forEach((v,j)=>mem.set(base+j*4,v));path.push('EVICT_PREPARE','EVICT_REQUEST','EVICT_WAIT');evict=' Dirty victim written back.'}path.push('REFILL_REQUEST','REFILL_WAIT','REFILL_UPDATE','TAG_CHECK','LOOKUP_WAIT');let base=(a&0xffffffe0)>>>0;l={tag,dirty:false,words:Array.from({length:8},(_,j)=>mem.get(base+j*4)||0)};lines[i]=l}
+if(op==='write'){l.words[slot]=w;l.dirty=true}
+path.push(op==='read'?'READ_DATA_ACCESS':'WRITE_DATA_ACCESS','WAIT');$('#pl-path').textContent=path.join(' → ');$('#pl-result').textContent=(hit?'Hit':'Miss')+' · '+(op==='read'?'Read '+hex(l.words[slot]):'Wrote '+hex(w))+'.'+evict;render()};
+$('#pl-clear').onclick=()=>{lines=Array(16).fill(null);mem.clear();render();$('#pl-result').textContent='Model cleared.';$('#pl-path').textContent='Request → TAG_CHECK';$('#pl-fields').textContent='Tag [31:9] · Index [8:5] · Offset [4:0]'};
+const studies={signal:['EEG and annotations','EEG records electrical activity over time. Sleep-stage annotations provide reference labels for classification. A recorded signal is required for a genuine signal explorer.'],data:['Dataset preprocessing','Sleep-EDF, ISRUC and CAP are relevant sleep research datasets. Channel selection, annotation alignment and preprocessing must be checked against each dataset and experiment. No processed samples are available here.'],models:['Model comparison','CNNs extract local patterns, GRUs model sequences, Transformers use attention, and SNNs use spikes. No completed training results are available for a performance ranking.'],eval:['Evaluation','Accuracy measures correct predictions. Macro-F1 averages class F1 scores equally. Cohen’s kappa adjusts agreement for chance. Confusion matrices and per-class scores reveal stage-specific errors. No measured scores are supplied.'],hardware:['Hardware considerations','Memory use, numerical precision, compute cost and latency matter when mapping models to hardware. ASIC implementation requires a defined architecture and verified synthesis results.']};
+all('[data-study]').forEach(b=>b.onclick=()=>{all('[data-study]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));let s=studies[b.dataset.study];$('#pl-study').replaceChildren();let h=document.createElement('strong'),p=document.createElement('p');h.textContent=s[0];p.textContent=s[1];$('#pl-study').append(h,p)});
+const flows=[['Parcel identification','RFID provides a tag identifier associated with a parcel. The exact tag format and reader configuration are not documented here.'],['Computer vision','A camera can provide visual observations of a parcel. The demonstration combines RFID and computer vision; the available evidence does not specify the recognition model or matching rules.'],['Tracking data','Identification and visual observations can be associated in a tracking workflow. The portfolio records the UPS India Technology Center presentation. No production deployment or measured tracking accuracy is documented.']];
+all('[data-flow]').forEach(b=>b.onclick=()=>{all('[data-flow]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));let s=flows[Number(b.dataset.flow)],h=document.createElement('strong'),p=document.createElement('p');h.textContent=s[0];p.textContent=s[1];$('#pl-flow').replaceChildren(h,p)});
+})();
+</script>
+</section>
+
+
     <hr class="m-0">
 
     <!-- ======================== PRODUCT WORK ======================== -->
@@ -457,7 +908,7 @@
               <div class="pw-card-right">
                 <a href="assets/projects/mento/thumb.png" target="_blank" class="pw-img-frame"
                   title="MENTO V3 Working Hardware Prototype" style="height: 290px;">
-                  <img src="assets/projects/mento/thumb.png" alt="MENTO Band Working Wearable Prototype"
+                  <img loading="lazy" src="assets/projects/mento/thumb.png" alt="MENTO Band Working Wearable Prototype"
                     class="pw-right-img">
                   <div class="pw-img-label">MENTO V3 Wearable &middot; On-Device UI</div>
                 </a>
@@ -497,7 +948,7 @@
               <div class="pw-card-right">
                 <a href="https://www.linkedin.com/feed/update/urn:li:activity:7502699853647360000/" target="_blank"
                   class="pw-img-frame" title="View Product Day post on LinkedIn">
-                  <img src="assets/images/Productdaypic.png" alt="Product Day at Inceptarc" class="pw-right-img">
+                  <img loading="lazy" src="assets/images/Productdaypic.png" alt="Product Day at Inceptarc" class="pw-right-img">
                   <div class="pw-img-label">Product Day &middot; Inceptarc</div>
                 </a>
               </div>
@@ -623,7 +1074,7 @@
               <div class="pw-card-right">
                 <a href="assets/images/PS_selction.jpg" target="_blank" class="pw-img-frame"
                   title="Crafting Effective Problem Statements Infographic" style="background: #faf8f5;">
-                  <img src="assets/images/PS_selction.jpg" alt="A Guide to Crafting Effective Problem Statements"
+                  <img loading="lazy" src="assets/images/PS_selction.jpg" alt="A Guide to Crafting Effective Problem Statements"
                     class="pw-right-img" style="object-fit: contain;">
                   <div class="pw-img-label">Problem Formulation Guide</div>
                 </a>
@@ -666,7 +1117,7 @@
               <div class="pw-card-right">
                 <a href="assets/docs/FSM_design.pdf" target="_blank" class="pw-img-frame"
                   title="The Universal FSM Design Guide">
-                  <img src="assets/images/metl.png" alt="The Universal FSM Design Guide - 4 Stage Framework"
+                  <img loading="lazy" src="assets/images/metl.png" alt="The Universal FSM Design Guide - 4 Stage Framework"
                     class="pw-right-img" style="object-fit: cover; object-position: center;">
                   <div class="pw-img-label">FSM Architecture Guide</div>
                 </a>
@@ -692,7 +1143,7 @@
           <div class="resume-content mr-auto">
             <div class="project-card-inner">
               <div class="project-img-wrap">
-                <img src="https://raw.githubusercontent.com/aadarsh2812/Morph/HEAD/docs/figures/os0001-klayout-annotated.png" alt="Annotated MORPH OS0001 chip layout" class="project-thumbnail"
+                <img loading="lazy" src="assets/morph-die.png" alt="Annotated MORPH OS0001 chip layout" class="project-thumbnail"
                   style="object-fit: contain; background: var(--bg-alt); padding: 8px;">
               </div>
               <div class="project-details">
@@ -768,7 +1219,7 @@
           <div class="resume-content mr-auto">
             <div class="project-card-inner">
               <div class="project-img-wrap">
-                <img src="assets/projects/Cache_memory/cache_icon.png" alt="Configurable Cache Memory Design in Verilog"
+                <img loading="lazy" src="assets/projects/Cache_memory/cache_icon.png" alt="Configurable Cache Memory Design in Verilog"
                   class="project-thumbnail">
               </div>
               <div class="project-details">
@@ -796,7 +1247,7 @@
           <div class="resume-content mr-auto">
             <div class="project-card-inner">
               <div class="project-img-wrap">
-                <img src="assets/projects/space/thumb.png" alt="VGA Pong on FPGA on Silicon" class="project-thumbnail">
+                <img loading="lazy" src="assets/projects/space/thumb.png" alt="VGA Pong on FPGA on Silicon" class="project-thumbnail">
               </div>
               <div class="project-details">
                 <h3 class="mb-0">VGA Pong on FPGA</h3>
@@ -828,7 +1279,7 @@
           <div class="resume-content mr-auto">
             <div class="project-card-inner">
               <div class="project-img-wrap">
-                <img src="assets/projects/pcb/1726451922873.jpg" alt="LED Sequence PCB Design"
+                <img loading="lazy" src="assets/projects/pcb/1726451922873.jpg" alt="LED Sequence PCB Design"
                   class="project-thumbnail">
               </div>
               <div class="project-details">
@@ -854,7 +1305,7 @@
           <div class="resume-content mr-auto">
             <div class="project-card-inner">
               <div class="project-img-wrap">
-                <img src="assets/projects/musclesync/thumb.jpg" alt="Muscle-Sync EMG" class="project-thumbnail">
+                <img loading="lazy" src="assets/projects/musclesync/thumb.jpg" alt="Muscle-Sync EMG" class="project-thumbnail">
               </div>
               <div class="project-details">
                 <h3 class="mb-0">Muscle-Sync</h3>
@@ -880,7 +1331,7 @@
           <div class="resume-content mr-auto">
             <div class="project-card-inner">
               <div class="project-img-wrap">
-                <img src="assets/projects/pistream/thumb.jpeg" alt="PiStream" class="project-thumbnail">
+                <img loading="lazy" src="assets/projects/pistream/thumb.jpeg" alt="PiStream" class="project-thumbnail">
               </div>
               <div class="project-details">
                 <h3 class="mb-0">PiStream</h3>
@@ -938,7 +1389,7 @@
             </div>
             <div class="exp-block-right">
               <div class="exp-img-frame">
-                <img src="assets/experience/struent.jpeg" alt="Struent Semiconductors" class="exp-right-img">
+                <img loading="lazy" src="assets/experience/struent.jpeg" alt="Struent Semiconductors" class="exp-right-img">
                 <div class="exp-img-label">Struent Semiconductors</div>
               </div>
             </div>
@@ -978,7 +1429,7 @@
             <div class="exp-block-right">
               <div class="exp-img-frame"
                 style="background: #fff; display: flex; align-items: center; justify-content: center; padding: 1rem;">
-                <img src="assets/web_img/BBBLogo0-1710785117579.avif" alt="Big Bang Boom Solutions"
+                <img loading="lazy" src="assets/web_img/BBBLogo0-1710785117579.avif" alt="Big Bang Boom Solutions"
                   class="exp-right-img" style="object-fit: contain; width: 85%;">
                 <div class="exp-img-label">Drone Engineering</div>
               </div>
@@ -1032,7 +1483,7 @@
             </div>
             <div class="exp-block-right">
               <div class="exp-img-frame">
-                <img src="assets/experience/spinacle.jpg" alt="Spinacle Technologies" class="exp-right-img">
+                <img loading="lazy" src="assets/experience/spinacle.jpg" alt="Spinacle Technologies" class="exp-right-img">
                 <div class="exp-img-label">Spinacle Technologies</div>
               </div>
             </div>
@@ -1068,7 +1519,7 @@
             </div>
             <div class="exp-block-right">
               <div class="exp-img-frame">
-                <img src="assets/certificates/spinacle.jpg" alt="Spinacle AIoT Certificate" class="exp-right-img">
+                <img loading="lazy" src="assets/certificates/spinacle.jpg" alt="Spinacle AIoT Certificate" class="exp-right-img">
                 <div class="exp-img-label">Certificate of Excellence</div>
               </div>
             </div>
@@ -1117,7 +1568,7 @@
               <span class="text-primary">2023 &middot; 2027</span><br>
             </div>
             <div class="edu-img-wrap mt-3">
-              <img src="assets/education/rit.png" alt="Rajalakshmi Institute of Technology" class="edu-inst-img">
+              <img loading="lazy" src="assets/education/rit.png" alt="Rajalakshmi Institute of Technology" class="edu-inst-img">
             </div>
           </div>
         </div>
@@ -1125,8 +1576,7 @@
       </div>
     </section>
     <hr class="m-0">
-    <!-- ======================== SKILLS (HIDDEN) ======================== -->
-    <!--
+    <!-- Skills -->
     <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="skills">
       <div class="my-auto">
         <h2 class="mb-5">Skills &amp; Tools</h2>
@@ -1251,8 +1701,6 @@
       </div>
     </section>
     <hr class="m-0">
-    -->
-
     <!-- ======================== CAREER HIGHLIGHTS ======================== -->
     <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="highlights">
       <div class="my-auto">
@@ -1394,17 +1842,17 @@
           <div class="certs-carousel-wrapper mb-5">
             <button class="carousel-nav nav-left"><i class="fas fa-chevron-left"></i></button>
             <div class="certs-img-track">
-              <div class="cert-img-card"><img src="assets/achievements/SIH_cup.jpg"
+              <div class="cert-img-card"><img loading="lazy" src="assets/achievements/SIH_cup.jpg"
                   alt="Smart India Hackathon 2025 Trophy - Top 5 Nationwide at LPU Punjab"></div>
-              <div class="cert-img-card"><img src="assets/certificates/paper presentation (ICPECTS) SAIRAM.png"
+              <div class="cert-img-card"><img loading="lazy" src="assets/certificates/paper presentation (ICPECTS) SAIRAM.png"
                   alt="Paper Presentation Sairam"></div>
-              <div class="cert-img-card"><img src="assets/achievements/Pals-pic (1).png" alt="PALS Pitch Fest 2026">
+              <div class="cert-img-card"><img loading="lazy" src="assets/achievements/Pals-pic (1).png" alt="PALS Pitch Fest 2026">
               </div>
-              <div class="cert-img-card"><img src="assets/certificates/AIC&Pals.jpeg" alt="AIC & PALS Certificate">
+              <div class="cert-img-card"><img loading="lazy" src="assets/certificates/AIC&Pals.jpeg" alt="AIC & PALS Certificate">
               </div>
-              <div class="cert-img-card"><img src="assets/certificates/Pals_cluster.jpeg" alt="PALS Cluster Finals">
+              <div class="cert-img-card"><img loading="lazy" src="assets/certificates/Pals_cluster.jpeg" alt="PALS Cluster Finals">
               </div>
-              <div class="cert-img-card"><img src="assets/achievements/science.jpeg"
+              <div class="cert-img-card"><img loading="lazy" src="assets/achievements/science.jpeg"
                   alt="Award for Outstanding Contribution - Centre of Excellence for IoT, National Science Day RIT">
               </div>
             </div>
@@ -1494,15 +1942,15 @@
           <div class="certs-carousel-wrapper mb-5">
             <button class="carousel-nav nav-left"><i class="fas fa-chevron-left"></i></button>
             <div class="certs-img-track">
-              <div class="cert-img-card"><img src="assets/achievements/SIH_cup.jpg"
+              <div class="cert-img-card"><img loading="lazy" src="assets/achievements/SIH_cup.jpg"
                   alt="Smart India Hackathon 2025 Trophy - Grand Finale LPU Punjab"></div>
-              <div class="cert-img-card"><img src="assets/certificates/sih.jpeg"
+              <div class="cert-img-card"><img loading="lazy" src="assets/certificates/sih.jpeg"
                   alt="Smart India Hackathon 2025 Grand Finale Certificate"></div>
-              <div class="cert-img-card"><img src="assets/certificates/smart_inno_hack.jpeg"
+              <div class="cert-img-card"><img loading="lazy" src="assets/certificates/smart_inno_hack.jpeg"
                   alt="Smart Innovators Hackathon"></div>
-              <div class="cert-img-card"><img src="assets/certificates/Adastra.jpeg"
+              <div class="cert-img-card"><img loading="lazy" src="assets/certificates/Adastra.jpeg"
                   alt="Vishwakarma'26 National Hackathon"></div>
-              <div class="cert-img-card"><img src="assets/certificates/lam.png"
+              <div class="cert-img-card"><img loading="lazy" src="assets/certificates/lam.png"
                   alt="Lam Research Talent Challenge 2024">
               </div>
             </div>
@@ -1605,17 +2053,17 @@
           <div class="certs-carousel-wrapper mb-3">
             <button class="carousel-nav nav-left"><i class="fas fa-chevron-left"></i></button>
             <div class="certs-img-track">
-              <div class="cert-img-card"><img src="assets/certificates/RISC-V.png" alt="Introduction to RISC-V"></div>
-              <div class="cert-img-card"><img src="assets/certificates/Emb.png" alt="Embedded for Beginners"></div>
-              <div class="cert-img-card"><img src="assets/certificates/aws get starting with iot.jpg"
+              <div class="cert-img-card"><img loading="lazy" src="assets/certificates/RISC-V.png" alt="Introduction to RISC-V"></div>
+              <div class="cert-img-card"><img loading="lazy" src="assets/certificates/Emb.png" alt="Embedded for Beginners"></div>
+              <div class="cert-img-card"><img loading="lazy" src="assets/certificates/aws get starting with iot.jpg"
                   alt="Getting Started with AWS IoT"></div>
-              <div class="cert-img-card"><img src="assets/certificates/linked in electronics fundaments.png"
+              <div class="cert-img-card"><img loading="lazy" src="assets/certificates/linked in electronics fundaments.png"
                   alt="Electronics Foundations"></div>
-              <div class="cert-img-card"><img src="assets/certificates/Altium.jpg" alt="PCB Basic Design Course"></div>
+              <div class="cert-img-card"><img loading="lazy" src="assets/certificates/Altium.jpg" alt="PCB Basic Design Course"></div>
               <div class="cert-img-card"><img
                   src="assets/certificates/Understanding Incubation and Entrepreneurship (1).png"
                   alt="Incubation & Entrepreneurship"></div>
-              <div class="cert-img-card"><img src="assets/certificates/digital_electronics.png" alt="Digital Circuits">
+              <div class="cert-img-card"><img loading="lazy" src="assets/certificates/digital_electronics.png" alt="Digital Circuits">
               </div>
             </div>
             <button class="carousel-nav nav-right"><i class="fas fa-chevron-right"></i></button>
@@ -1639,7 +2087,7 @@
                   and professional networking in electronics and telecommunications engineering.</p>
                 <div class="mt-3 mb-3">
                   <div class="cert-img-card" style="max-width: 280px; height: 195px;">
-                    <img src="assets/certificates/IETE&mem.jpeg" alt="IETE Students Forum Membership Certificate">
+                    <img loading="lazy" src="assets/certificates/IETE&mem.jpeg" alt="IETE Students Forum Membership Certificate">
                   </div>
                 </div>
                 <a href="assets/certificates/IETE&mem.jpeg" target="_blank" class="cert-link d-inline-block">
@@ -1987,12 +2435,12 @@
   <script src="vendor/jquery/jquery.min.js"></script>
   <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="vendor/jquery-easing/jquery.easing.min.js"></script>
-  <script src="js/resume.min.js"></script>
+
 
   <!-- Image Lightbox Modal -->
   <div id="img-lightbox" class="lightbox-overlay" onclick="closeLightbox()">
     <button class="lightbox-close" onclick="closeLightbox()" aria-label="Close">&times;</button>
-    <img id="lightbox-img" class="lightbox-img" alt="Expanded view" onclick="event.stopPropagation()">
+    <img loading="lazy" id="lightbox-img" class="lightbox-img" alt="Expanded view" onclick="event.stopPropagation()">
     <p id="lightbox-caption" class="lightbox-caption"></p>
   </div>
 
@@ -2094,18 +2542,6 @@
   </style>
 
   <script>
-    // Scroll Animations
-    const observerOptions = { threshold: 0.08, rootMargin: '0px 0px -40px 0px' };
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) entry.target.classList.add('animate-in');
-      });
-    }, observerOptions);
-    document.querySelectorAll('.resume-item, .cert-card, .award-item, .exp-block, .achievement-block').forEach(el => {
-      el.classList.add('animate-ready');
-      observer.observe(el);
-    });
-
     // Image Lightbox
     function openLightbox(imgEl) {
       const overlay = document.getElementById('img-lightbox');
@@ -2139,44 +2575,12 @@
       if (!track) return;
       const leftBtn = wrapper.querySelector('.nav-left');
       const rightBtn = wrapper.querySelector('.nav-right');
-      let isHovered = false;
-
-      // Duplicate cards for infinite seamless loop
-      const cards = Array.from(track.children);
-      cards.forEach(card => {
-        const clone = card.cloneNode(true);
-        const img = clone.querySelector('img');
-        if (img) {
-          img.style.cursor = 'zoom-in';
-          img.addEventListener('click', (e) => {
-            e.preventDefault(); e.stopPropagation();
-            openLightbox(img);
-          });
-        }
-        track.appendChild(clone);
-      });
-
-      wrapper.addEventListener('mouseenter', () => isHovered = true);
-      wrapper.addEventListener('mouseleave', () => isHovered = false);
-      wrapper.addEventListener('touchstart', () => isHovered = true, { passive: true });
-      wrapper.addEventListener('touchend', () => isHovered = false);
-
-      function autoScroll() {
-        if (!isHovered) {
-          track.scrollLeft += 0.8;
-          if (track.scrollLeft >= track.scrollWidth / 2) {
-            track.scrollLeft -= track.scrollWidth / 2;
-          }
-        }
-        requestAnimationFrame(autoScroll);
-      }
-      requestAnimationFrame(autoScroll);
-
+      track.tabIndex = 0;
       if (leftBtn) leftBtn.addEventListener('click', () => {
-        track.scrollBy({ left: -300, behavior: 'smooth' });
+        track.scrollBy({ left: -300, behavior: 'auto' });
       });
       if (rightBtn) rightBtn.addEventListener('click', () => {
-        track.scrollBy({ left: 300, behavior: 'smooth' });
+        track.scrollBy({ left: 300, behavior: 'auto' });
       });
     });
     // Testimonial carousel uses the same certs-carousel-wrapper auto-scroll engine above — no extra init needed.

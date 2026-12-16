@@ -1,0 +1,93 @@
+const http = require('node:http');
+const fs = require('node:fs');
+const path = require('node:path');
+const os = require('node:os');
+const { spawn } = require('node:child_process');
+const root = __dirname;
+const scratch = fs.mkdtempSync(path.join(os.tmpdir(), 'portfolio-qa-'));
+const mime = {'.html':'text/html','.css':'text/css','.js':'text/javascript','.json':'application/json','.svg':'image/svg+xml','.png':'image/png','.jpg':'image/jpeg','.jpeg':'image/jpeg','.webp':'image/webp','.pdf':'application/pdf','.woff2':'font/woff2'};
+const server = http.createServer((req,res)=>{
+  let p;
+  try { p = path.resolve(root, '.' + decodeURIComponent(new URL(req.url,'http://localhost').pathname)); } catch {res.writeHead(400).end();return;}
+  if (!p.startsWith(root + path.sep) && p !== root) {res.writeHead(403).end();return;}
+  if (fs.existsSync(p) && fs.statSync(p).isDirectory()) p=path.join(p,'index.html');
+  fs.readFile(p,(err,data)=>{if(err){res.writeHead(404).end();return;}res.writeHead(200,{'Content-Type':mime[path.extname(p).toLowerCase()] || 'application/octet-stream'}).end(data);});
+});
+const delay = ms => new Promise(r=>setTimeout(r,ms));
+async function main(){
+  const candidates=[process.env.EDGE_PATH,'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe','C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe'].filter(Boolean);
+  const browser=candidates.find(p=>fs.existsSync(p));
+  if(!browser) throw Error('Set EDGE_PATH to a Chromium executable');
+  await new Promise(r=>server.listen(0,'127.0.0.1',r));
+  const base='http://127.0.0.1:'+server.address().port;
+  const profile=path.join(scratch,'profile');
+  const proc=spawn(browser,['--headless=new','--disable-gpu','--no-first-run','--no-default-browser-check','--remote-debugging-port=0','--user-data-dir='+profile,'about:blank'],{windowsHide:true,stdio:'ignore'});
+  let ws;
+  try {
+    const portFile=path.join(profile,'DevToolsActivePort');
+    for(let i=0;i<100&&!fs.existsSync(portFile);i++) await delay(100);
+    if(!fs.existsSync(portFile)) throw Error('Chromium did not start');
+    const port=fs.readFileSync(portFile,'utf8').split(/\r?\n/)[0];
+    const pages=await (await fetch('http://127.0.0.1:'+port+'/json/list')).json();
+    ws=new WebSocket(pages.find(p=>p.type==='page').webSocketDebuggerUrl);
+    await new Promise((r,j)=>{ws.onopen=r;ws.onerror=j;});
+    let id=0;const pending=new Map(), errors=[];
+    ws.onmessage=e=>{const m=JSON.parse(e.data);if(m.id){const p=pending.get(m.id);if(!p)return;pending.delete(m.id);m.error?p.reject(Error(m.error.message)):p.resolve(m.result);}else if(m.method==='Runtime.exceptionThrown')errors.push(m.params.exceptionDetails.text);else if(m.method==='Network.loadingFailed' && !m.params.canceled && !(process.env.OFFLINE && m.params.blockedReason==="inspector")) errors.push(m.params.errorText);};
+    const send=(method,params={})=>new Promise((resolve,reject)=>{const n=++id;pending.set(n,{resolve,reject});ws.send(JSON.stringify({id:n,method,params}));});
+    const evaluate=async expression=>{const r=await send('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw Error(r.exceptionDetails.text);return r.result.value;};
+    await send('Runtime.enable');await send('Page.enable');await send('Network.enable');
+    if(process.env.OFFLINE) await send('Network.setBlockedURLs',{urls:['https://*']});
+    let failed=false;
+    for(const [name,width,height,mobile] of [['desktop',1440,900,false],['mobile',375,812,true]]){
+      errors.length=0;
+      await send('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:1,mobile});
+      await send('Page.navigate',{url:base+'/index.html'});
+      for(let i=0;i<100;i++){await delay(100);if(await evaluate("document.readyState === 'complete' && location.pathname === '/index.html'"))break;}
+      await delay(500);
+      const result=await evaluate(`(async()=>{const local=[...document.querySelectorAll('[src],link[href],a[href]')].map(el=>({tag:el.tagName,url:el.src||el.href})).filter(x=>x.url&&x.url.startsWith(location.origin+'/')); const urls=[...new Set(local.map(x=>x.url.split('#')[0]))];const broken=[];await Promise.all(urls.map(async url=>{try{const r=await fetch(url,{method:'HEAD'});if(!r.ok)broken.push(url);}catch{broken.push(url);}}));const missing=[...document.querySelectorAll('a[href^="#"]')].map(a=>a.getAttribute('href')).filter(h=>h.length>1&&!document.getElementById(decodeURIComponent(h.slice(1))));return {title:document.title,viewport:innerWidth,scrollWidth:document.documentElement.scrollWidth,broken,missing,images:[...document.images].filter(i=>i.getAttribute("src")&&i.complete&&!i.naturalWidth).map(i=>i.src),links:document.querySelectorAll('a[href]').length};})()`);
+      await send('Input.dispatchKeyEvent',{type:'keyDown',key:'Tab',code:'Tab',windowsVirtualKeyCode:9});
+      await send('Input.dispatchKeyEvent',{type:'keyUp',key:'Tab',code:'Tab',windowsVirtualKeyCode:9});
+      const focus=await evaluate('({tag:document.activeElement.tagName})');
+      await send('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'reduce'}]});
+      const reduced=await evaluate("matchMedia('(prefers-reduced-motion: reduce)').matches");
+      await send('Emulation.setEmulatedMedia',{features:[]});
+      const shot=await send('Page.captureScreenshot',{format:'png',captureBeyondViewport:false});
+      fs.writeFileSync(path.join(process.env.SHOTS||scratch,name+'.png'),Buffer.from(shot.data,'base64'));
+      await evaluate("document.querySelector('.entry-start').click()");
+      await delay(100);
+      if(!await evaluate("location.hash==='#world-first-site'"))throw Error('Start link failed');
+      await evaluate("document.querySelector('.entry-pin-morph').click()");
+      await delay(400);
+      if(!await evaluate("location.hash==='#morph-lab'"))throw Error('Map navigation failed');
+      await evaluate("document.querySelector('.station-nav summary').click();document.querySelector('.station-nav a[href=\"#about\"]').click()");
+      await delay(100);
+      if(!await evaluate("location.hash==='#about' && !document.querySelector('.station-nav details').open"))throw Error('Overview navigation failed');
+      console.log(name,await evaluate("JSON.stringify({domReadyMs:Math.round(performance.getEntriesByType('navigation')[0].domContentLoadedEventEnd),resources:performance.getEntriesByType('resource').length})"));
+      for(const id of ['morph-lab','mento-lab','project-lab','about','product-work','projects','experience','education','skills','highlights','recommendations','contact','world']) {
+        await evaluate("location.hash='"+id+"'");
+        await delay(140);
+        const check=await evaluate(`(()=>{
+          const el=document.getElementById('${id}'), click=s=>el.querySelector(s).click();
+          let ok=el.getBoundingClientRect().height>0;
+          if(el.id!=='world')ok&&=Math.abs(document.querySelector('.station-nav').getBoundingClientRect().top)<2;
+          if(el.id==='project-lab')ok&&=getComputedStyle(el.querySelector('p')).color===getComputedStyle(el).color;
+          if(el.id==='morph-lab'){click('button');click('button');ok&&=/Accumulator\\s+27/.test(el.querySelector('output').textContent);click('button')}
+          if(el.id==='mento-lab'){click('[data-node=wrist]');ok&&=el.querySelector('[data-node=wrist]').ariaPressed==='true'}
+          if(el.id==='project-lab'){
+            click('#pl-play');ok&&=el.querySelector('#pl-play').textContent==='Pause';click('#pl-reset');
+            click('[data-pl=cache]');click('button[type=submit]');click('button[type=submit]');ok&&=el.querySelector('#pl-result').textContent.includes('Hit');
+            click('[data-pl=sleep]');click('[data-study=models]');click('[data-pl=parcel]');click('[data-flow="2"]');click('[data-pl=pong]');
+          }
+          return {ok,width:document.documentElement.scrollWidth,top:Math.round(el.getBoundingClientRect().top)};
+        })()`);
+        if(!check.ok||check.width>width||check.top< -1||check.top>100){console.log(id,check);failed=true}
+        if(process.env.SHOTS && name==='mobile')fs.writeFileSync(path.join(process.env.SHOTS,id+'.png'),Buffer.from((await send('Page.captureScreenshot',{format:'png'})).data,'base64'));
+      }
+      console.log(JSON.stringify({name,...result,focus,reduced,errors:[...errors]}));
+      if(!reduced||focus.tag==='BODY'||result.scrollWidth>width||result.broken.length||result.missing.length||result.images.length||errors.length)failed=true;
+    }
+    console.log('Screenshots: '+(process.env.SHOTS||scratch));
+    if(failed)process.exitCode=1;
+  } finally {if(ws)ws.close();proc.kill();server.close();}
+}
+main().catch(e=>{console.error(e);server.close();process.exitCode=1;});

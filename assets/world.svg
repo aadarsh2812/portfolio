@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-labelledby="title" shape-rendering="crispEdges">
+<title id="title">Three engineering stations on a forested archipelago at night</title>
+<defs>
+  <linearGradient id="sea" x2=".85" y2="1"><stop stop-color="#071316"/><stop offset="1" stop-color="#103039"/></linearGradient>
+  <pattern id="water" width="83" height="47" patternUnits="userSpaceOnUse"><path d="M11 18h14m25 11h8m10 14h5" stroke="#336060" opacity=".29"/><path d="M37 5h5m-35 31h20" stroke="#1e464a" opacity=".8"/></pattern>
+  <pattern id="ground" width="37" height="23" patternUnits="userSpaceOnUse"><path d="M3 5h3m23 3h4m-14 8h8" stroke="#477453" opacity=".45"/><path d="M11 10h4m17 11h3" stroke="#122c27"/></pattern>
+  <pattern id="rock" width="30" height="22" patternUnits="userSpaceOnUse"><path d="M3 3v6h7m12 6v4h5" fill="none" stroke="#254747"/><path d="M15 8v7h2" fill="none" stroke="#101f23"/></pattern>
+  <radialGradient id="fade"><stop stop-color="white"/><stop offset=".95" stop-color="black"/></radialGradient>
+  <mask id="texture"><ellipse cx="900" cy="442" rx="550" ry="415" fill="url(#fade)" shape-rendering="auto"/></mask>
+  <g id="pine">
+    <path d="M-25 4l19-9 29 10L8 12z" fill="#0c2824" opacity=".75"/>
+    <path d="M-2-14h5V3h-5" fill="#775d44"/>
+    <path d="M0-48h3v7h3v6h5v6H7v4h8v6h-5v3h9v6L2-4l-22-7v-6h7v-6h-3v-5h6v-7h4v-6h4z" fill="#174735"/>
+    <path d="M0-48h3v7H0v6h-4v6h5v5h-9v5h4v4h-10v5h-6v-7h7v-6h-3v-5h6v-7h4v-6h4z" fill="#3b6849"/>
+    <path d="M4-31h7v2H7v4h8v6h-5v3h9v6L2-4v-12l5-3v-5l-4-2z" fill="#12372e"/>
+  </g>
+  <g id="boulder"><path d="M-10 1l4-7 9-4 9 7v6L3 8z" fill="#284445"/><path d="M-10 1l4-7 9-4 9 7L1 2z" fill="#50705a"/></g>
+  <g id="spark"><path d="M0-4h2v3h3v2H2v3H0V1h-3v-2h3z" fill="#e1b977"/></g>
+  <g id="window"><path d="M0 0l16 7v13L0 13z" fill="#17272a"/><path d="M2 3l5 2v8l-5-2zm7 3l5 2v8l-5-2z" fill="#e9a85c"/><path d="M2 3l5 2v3L2 6zm7 3l5 2v3l-5-2z" fill="#ffe29b"/></g>
+  <g id="lamp"><path d="M0 0v-17h6" fill="none" stroke="#917f58" stroke-width="2"/><path d="M5-19h5v4H5z" fill="#eed893"/><path d="M5-15l-4 13 15 4-6-17" fill="#dca65b" opacity=".16"/></g>
+  <path id="north" d="M670 328l-34-16v-12l-24-11v-28l30-13v-20l46-20 20 9 66-29v-22l40-18 27 11 50-22 37 16 33-14 59 26v18l35 15v22l29 13v23l-23 11v21l-54 24-22-10-70 32-27-12-80 36-49-22-29 13-54-24z"/>
+  <path id="west" d="M574 518l-41-18v-16l-24-11v-22l35-16v-18l42-19 25 11 58-26 28 12 26-12 62 28v15l30 13v34l-24 11v19l-56 25-28-13-62 28-49-22-22 10z"/>
+  <path id="east" d="M854 571l-29-13v-23l-24-10v-16l31-14v-24l55-25 37 17 69-32 26 12 30-14 51 23v18l32 14v25l-23 10v25l-49 22-19-9-62 28-23-10-43 19-56-25z"/>
+</defs>
+<path d="M0 0h1200v800H0z" fill="url(#sea)"/>
+<path d="M0 0h1200v800H0z" fill="url(#water)" mask="url(#texture)"/>
+<path d="M405 106h2v2h-2zm78 70h2v2h-2zm28-104h2v2h-2zm40 47h3v2h-3zm42 68h2v2h-2zm29-87h2v2h-2zm42-49h2v2h-2zm35 86h2v2h-2zm45-74h3v2h-3zm65 26h2v2h-2zm58-39h2v2h-2zm47 35h2v2h-2zm53 23h3v2h-3zm49-59h2v2h-2zm37 92h2v2h-2zm56-58h2v2h-2zm43 102h2v2h-2zm-19 84h2v2h-2z" fill="#84a7a0" opacity=".68"/>
+<g opacity=".83"><use href="#spark" x="563" y="80"/><use href="#spark" x="714" y="107"/><use href="#spark" x="952" y="60"/><use href="#spark" x="1127" y="126"/></g>
+<g fill="none" stroke-linejoin="bevel">
+  <use href="#north" y="28" stroke="#214849" stroke-width="18" opacity=".65"/>
+  <use href="#west" y="27" stroke="#214849" stroke-width="16" opacity=".65"/>
+  <use href="#east" y="31" stroke="#214849" stroke-width="17" opacity=".65"/>
+</g>
+<!-- Cliffs are layered downward so each shoreline retains its stepped profile. -->
+<g stroke-linejoin="bevel">
+  <use href="#north" y="26" fill="#10292e" stroke="#183a3e" stroke-width="6"/><use href="#north" y="19" fill="#273c36"/><use href="#north" y="13" fill="url(#rock)"/><use href="#north" fill="#254634" stroke="#57704b" stroke-width="4"/><use href="#north" fill="url(#ground)"/>
+  <use href="#west" y="24" fill="#10292e" stroke="#183a3e" stroke-width="6"/><use href="#west" y="18" fill="#273c36"/><use href="#west" y="12" fill="url(#rock)"/><use href="#west" fill="#274c38" stroke="#5c7550" stroke-width="4"/><use href="#west" fill="url(#ground)"/>
+  <use href="#east" y="29" fill="#10292e" stroke="#183a3e" stroke-width="6"/><use href="#east" y="21" fill="#273c36"/><use href="#east" y="14" fill="url(#rock)"/><use href="#east" fill="#264735" stroke="#536f4d" stroke-width="4"/><use href="#east" fill="url(#ground)"/>
+</g>
+<!-- Timber walkways follow the same projection as the buildings. -->
+<g fill="none" stroke-linejoin="miter">
+  <path d="M794 346l-88 39 0 13-19 9m232-76 69 31v34l34 15v37m-236 35 69 31" stroke="#102b2a" stroke-width="17"/>
+  <path d="M794 340l-88 39v13l-19 9m232-76 69 31v34l34 15v37m-236 35 69 31" stroke="#82684b" stroke-width="13"/>
+  <path d="M794 340l-88 39v13l-19 9m232-76 69 31v34l34 15v37m-236 35 69 31" stroke="#b39766" stroke-width="11" stroke-dasharray="2 4"/>
+  <path d="M655 294l49 22 57-25 51 23 68-30 66 29 84-37m-234 60 19-8v-15m-267 150l51 23 57-25 42 19 48-21 38 17m-168 29 31-14v-24m204 55 49 22 56-25 36 16 78-35m-131 63 19-9v-35m74 1 20 9" stroke="#162e2a" stroke-width="9"/>
+  <path d="M655 294l49 22 57-25 51 23 68-30 66 29 84-37m-234 60 19-8v-15m-267 150l51 23 57-25 42 19 48-21 38 17m-168 29 31-14v-24m204 55 49 22 56-25 36 16 78-35m-131 63 19-9v-35m74 1 20 9" stroke="#84a274" stroke-width="3"/>
+  <path d="M655 294l49 22 57-25 51 23 68-30 66 29 84-37m-234 60 19-8v-15m-267 150l51 23 57-25 42 19 48-21 38 17m-168 29 31-14v-24m204 55 49 22 56-25 36 16 78-35m-131 63 19-9v-35m74 1 20 9" stroke="#c6bf79" stroke-width="1" stroke-dasharray="5 12"/>
+</g>
+<g>
+  <use href="#pine" x="656" y="265"/><use href="#pine" x="676" y="254"/><use href="#pine" x="697" y="272"/><use href="#pine" x="640" y="281"/><use href="#pine" x="675" y="286"/><use href="#pine" x="721" y="247"/><use href="#pine" x="756" y="221"/><use href="#pine" x="782" y="206"/>
+  <use href="#pine" x="1004" y="209"/><use href="#pine" x="1027" y="230"/><use href="#pine" x="1047" y="253"/><use href="#pine" x="1023" y="265"/><use href="#pine" x="1053" y="285"/><use href="#pine" x="1005" y="288"/>
+  <use href="#boulder" x="743" y="314"/><use href="#boulder" x="708" y="296"/><use href="#boulder" x="984" y="301"/>
+</g>
+<!-- Silicon laboratory. The roof carries a stylized processor package. -->
+<g>
+  <path d="M765 279l112-50 115 51-111 51z" fill="#152b29" opacity=".8"/>
+  <path d="M779 219l101 45v42l-101-45z" fill="#374e4c"/><path d="M880 264l96-43v42l-96 43z" fill="#203635"/>
+  <path d="M772 218l106-47 105 47-104 47z" fill="#759077"/><path d="M772 218l107 47v8l-107-48z" fill="#3a5955"/><path d="M879 265l104-47v8l-104 47z" fill="#263d3b"/>
+  <path d="M789 218l89-40 88 40-87 40z" fill="#425c52"/>
+  <path d="M824 216l54-24 55 24-55 25z" fill="#223737"/>
+  <path d="M832 208l46-21 47 21-47 21z" fill="#242d34"/><path d="M832 208l46 21v7l-46-21z" fill="#17272b"/><path d="M878 229l47-21v7l-47 21z" fill="#172327"/>
+  <path d="M848 208l30-14 31 14-31 14z" fill="#9f8659"/><path d="M855 208l23-10 24 10-24 10z" fill="#557c6b"/><path d="M870 208l8-4 9 4-9 4z" fill="#c5be80"/>
+  <path d="M837 210l-12 6m20-2-12 6m22-1-12 6m22-2-12 6m36-5 12 6m-4-10 12 6m-2-10 12 6m-3-10 12 6" fill="none" stroke="#ddb272" stroke-width="2"/>
+  <use href="#window" x="785" y="235"/><use href="#window" x="806" y="244"/><use href="#window" x="827" y="254"/><use href="#window" x="849" y="264"/>
+  <g transform="translate(975 0) scale(-1 1)"><use href="#window" x="5" y="238"/><use href="#window" x="25" y="247"/><use href="#window" x="45" y="256"/></g>
+  <path d="M893 280l12-5v20l-12 5z" fill="#142728"/><path d="M895 281l7-3v7l-7 3z" fill="#bfaa72"/>
+</g>
+<g>
+  <use href="#pine" x="679" y="333"/><use href="#pine" x="710" y="351"/><use href="#pine" x="726" y="348"/><use href="#pine" x="753" y="340"/><use href="#pine" x="778" y="350"/><use href="#lamp" x="806" y="336"/><use href="#lamp" x="913" y="314"/><use href="#pine" x="959" y="329"/><use href="#boulder" x="989" y="322"/>
+  <use href="#pine" x="549" y="456"/><use href="#pine" x="568" y="434"/><use href="#pine" x="596" y="444"/><use href="#pine" x="601" y="420"/><use href="#pine" x="739" y="409"/><use href="#pine" x="766" y="425"/><use href="#pine" x="790" y="452"/>
+</g>
+<!-- Product studio. A glazed corner and stepped roof set it apart from the foundry. -->
+<g>
+  <path d="M603 458l64-29 91 41-63 28z" fill="#152e29"/>
+  <path d="M612 427l71 32v38l-71-32z" fill="#5c5d49"/><path d="M683 459l65-29v38l-65 29z" fill="#394844"/>
+  <path d="M606 428l65-29 83 37-65 29z" fill="#8a8561"/><path d="M606 428l83 37v8l-83-37z" fill="#596754"/><path d="M689 465l65-29v8l-65 29z" fill="#40504a"/>
+  <path d="M616 426l55-25 68 31-55 25z" fill="#61766a"/><path d="M637 420l34-15 45 20-34 15z" fill="#283e3d"/>
+  <path d="M642 420l29-12 38 17-27 12z" fill="#87a49a"/>
+  <path d="M650 421l25-11m-17 15 26-11m-18 15 26-11m-17 15 25-11" stroke="#435e58"/>
+  <use href="#window" x="617" y="442"/><use href="#window" x="637" y="451"/><use href="#window" x="657" y="460"/>
+  <path d="M695 473l41-18v13l-41 18z" fill="#a67049"/><path d="M696 473l11-5v10l-11 5zm14-6 11-5v10l-11 5zm14-6 11-5v10l-11 5z" fill="#f3b26f"/>
+  <use href="#lamp" x="700" y="499"/>
+</g>
+<g>
+  <use href="#pine" x="561" y="494"/><use href="#pine" x="579" y="511"/><use href="#pine" x="615" y="521"/><use href="#pine" x="645" y="529"/><use href="#pine" x="767" y="512"/><use href="#boulder" x="687" y="514"/><use href="#boulder" x="742" y="496"/>
+  <use href="#pine" x="840" y="511"/><use href="#pine" x="867" y="493"/><use href="#pine" x="891" y="487"/><use href="#pine" x="903" y="514"/><use href="#pine" x="1074" y="467"/><use href="#pine" x="1096" y="495"/><use href="#pine" x="1107" y="517"/>
+</g>
+<!-- Communications tower and its field station. -->
+<g>
+  <path d="M935 524l64-29 72 32-64 29z" fill="#142f2a"/>
+  <path d="M951 500l54 24v31l-54-24z" fill="#4b5a4c"/><path d="M1005 524l46-21v31l-46 21z" fill="#2d443e"/>
+  <path d="M946 502l49-22 61 27-50 22z" fill="#708268"/><path d="M946 502l60 27v6l-60-27z" fill="#506655"/><path d="M1006 529l50-22v6l-50 22z" fill="#354e42"/>
+  <path d="M976 501l20-9 22 10-20 9z" fill="#263f3e"/>
+  <path d="M984 504l11-110 13 109m-13-109 4 117m-13-23 19 9m-16-28 14 9m-12-27 9 7m-8-27 6 6m-7 14 9-13m-12 31 14-10m-16 29 18-11m-20 28 22-9" fill="none" stroke="#8eaa96" stroke-width="2"/>
+  <path d="M996 398v-23m-15 11 32 14m-26-21 21 9" stroke="#b0a787" stroke-width="2"/>
+  <path d="M994 373h5v5h-5z" fill="#ffba6a"/><path d="M990 369h13v13h-13z" fill="#ee8c49" opacity=".16"/>
+  <use href="#window" x="961" y="515"/><use href="#window" x="981" y="524"/>
+  <path d="M1013 538l14-6v12l-14 6z" fill="#e4ab63"/>
+  <use href="#lamp" x="1039" y="550"/>
+</g>
+<g>
+  <use href="#pine" x="858" y="559"/><use href="#pine" x="882" y="551"/><use href="#pine" x="899" y="572"/><use href="#pine" x="920" y="581"/><use href="#pine" x="949" y="575"/><use href="#pine" x="1070" y="556"/><use href="#pine" x="1094" y="548"/><use href="#boulder" x="971" y="560"/><use href="#boulder" x="1048" y="559"/>
+</g>
+<!-- Detached skerries and a small survey boat. -->
+<g>
+  <path d="M1040 643l34-15 38 17-34 16z" fill="#17383b"/><path d="M1043 638l31-14 32 14-30 13z" fill="#395c4b"/>
+  <use href="#boulder" x="1079" y="638"/><use href="#pine" transform="translate(1066 634) scale(.61)"/>
+  <path d="M609 628h24m-30 8h17m65 46h25m77-67h35m-22 8h36m-38 18h15m82 15h24m-15 9h23m167-57h19m-604-36h22m443-179h16m66-56h19m-16 7h12m-545-27h27m-14 9h12" stroke="#4f7470" opacity=".67"/>
+  <path d="M782 613l29-13 20 8-17 14-16 1z" fill="#0c2428"/>
+  <path d="M787 609l26-12 16 7-19 13-12-1z" fill="#98644b"/><path d="M791 609l23-10 10 5-15 8-10 1z" fill="#c59861"/>
+  <path d="M803 603v-7l8-4 8 4v7l-8 4z" fill="#455c58"/><path d="M803 596l8-4 8 4-8 4z" fill="#9d9c77"/><path d="M812 600l5-2v3l-5 2z" fill="#ffe09a"/>
+  <path d="M781 619h13m34-6h15m-54 12h12" stroke="#679088"/>
+</g>
+</svg>
