@@ -38,9 +38,10 @@ async function main(){
     await send('Runtime.enable');await send('Page.enable');await send('Network.enable');
     if(process.env.OFFLINE) await send('Network.setBlockedURLs',{urls:['https://*']});
     let failed=false;
-    for(const [name,width,height,mobile] of [['desktop',1440,900,false],['mobile',375,812,true]]){
+    for(const [name,width,height,mobile] of [['desktop',1440,900,false],['mobile',375,812,true],['compact',320,640,true],['tablet',768,1024,true]]){
       errors.length=0;
       await send('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:1,mobile});
+      await send('Emulation.setTouchEmulationEnabled',{enabled:mobile});
       await send('Page.navigate',{url:base+'/index.html'});
       for(let i=0;i<100;i++){await delay(100);if(await evaluate("document.readyState === 'complete' && location.pathname === '/index.html'"))break;}
       await delay(500);
@@ -48,22 +49,34 @@ async function main(){
       await send('Input.dispatchKeyEvent',{type:'keyDown',key:'Tab',code:'Tab',windowsVirtualKeyCode:9});
       await send('Input.dispatchKeyEvent',{type:'keyUp',key:'Tab',code:'Tab',windowsVirtualKeyCode:9});
       const focus=await evaluate('({tag:document.activeElement.tagName})');
+      if(await evaluate("scrollY>0 || document.querySelector('#world-directory').offsetHeight>0")) throw Error('Unexpected initial scroll or directory visibility');
       await send('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'reduce'}]});
       const reduced=await evaluate("matchMedia('(prefers-reduced-motion: reduce)').matches");
       await send('Emulation.setEmulatedMedia',{features:[]});
+      if(!await evaluate(`[...document.querySelectorAll('.entry-pin')].every(pin=>{
+        const r=pin.getBoundingClientRect();
+        return r.left>=0 && r.right<=innerWidth && (r.top>innerHeight || pin.contains(document.elementFromPoint(r.x+r.width/2,r.y+r.height/2)));
+      })`)) throw Error('Map hit area blocked at '+width);
       const shot=await send('Page.captureScreenshot',{format:'png',captureBeyondViewport:false});
       fs.writeFileSync(path.join(process.env.SHOTS||scratch,name+'.png'),Buffer.from(shot.data,'base64'));
       await evaluate("document.querySelector('.entry-start').click()");
       await delay(100);
       if(!await evaluate("location.hash==='#world-first-site'"))throw Error('Start link failed');
       await evaluate("document.querySelector('.entry-pin-morph').click()");
-      await delay(400);
+      await delay(450);
       if(!await evaluate("location.hash==='#morph-lab'"))throw Error('Map navigation failed');
+      await evaluate("document.querySelector('#morph-lab .ml-grid>div:first-child details').open=true");
+      await delay(400);
+      if(!await evaluate("!!document.querySelector('#morph-lab canvas')"))throw Error('Route geometry failed');
       await evaluate("document.querySelector('.station-nav summary').click();document.querySelector('.station-nav a[href=\"#about\"]').click()");
       await delay(100);
       if(!await evaluate("location.hash==='#about' && !document.querySelector('.station-nav details').open"))throw Error('Overview navigation failed');
       console.log(name,await evaluate("JSON.stringify({domReadyMs:Math.round(performance.getEntriesByType('navigation')[0].domContentLoadedEventEnd),resources:performance.getEntriesByType('resource').length})"));
-      for(const id of ['morph-lab','mento-lab','project-lab','about','product-work','projects','experience','education','skills','highlights','recommendations','contact','world']) {
+      await evaluate(`document.querySelector('.entry-directory-button').click(); document.querySelector('#world-directory a[href="#project-cache"]').click()`);
+      await delay(200);
+      if(!await evaluate("document.querySelector('#project-lab').offsetHeight>0 && document.querySelector('#project-cache').ariaPressed==='true' && document.querySelectorAll('#project-lab svg').length>=3"))throw Error('Cache directory failed');
+      await evaluate("document.querySelector('#project-pong').click()");
+      for(const id of ['morph-lab','mento-lab','project-lab','about','product-work','projects','experience','education','skills','research','highlights','recommendations','contact','world']) {
         await evaluate("location.hash='"+id+"'");
         await delay(140);
         const check=await evaluate(`(()=>{
