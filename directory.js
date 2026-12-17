@@ -16,7 +16,7 @@
     ["Workshop", "Skills and tools", "skills"],
     ["Innovation Hub", "Product development", "product-work"],
     ["Logistics Lab", "Parcel tracking", "project-parcel", "parcel"],
-    ["Memory Lane", "Academic milestones", "education"],
+    ["Memory Lane", "Photos and milestones", "gallery"],
     ["Communication Station", "Contact and social links", "contact"]
   ];
 

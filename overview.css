@@ -71,3 +71,29 @@ html,body#page-top,.container-fluid{overflow-x:clip}
   .entry-actions{gap:.35rem}
   .portfolio-entry .entry-overview{padding-inline:.45rem;font-size:.8rem}
 }
+
+#gallery{background:#0b272b;color:#f8efdb}
+.gallery-heading{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:.5rem;margin-bottom:2rem}
+#gallery h2{font:400 clamp(2.5rem,5vw,5rem)/1 Georgia,serif;color:inherit}
+#gallery .gallery-heading a,.album span{color:#ffc672}
+.album{display:grid;grid-template-columns:1.3fr .85fr 1fr;gap:clamp(1.25rem,3vw,3rem)}
+.album img{width:100%;height:clamp(13rem,22vw,20rem);object-fit:cover}
+.album figure{margin:0}
+.album figcaption{font-size:1rem;line-height:1.55}
+.album span{display:block;font: .8rem/1.5 monospace;margin:1rem 0 .4rem}
+.album strong{display:block;font:normal 1.6rem/1.2 Georgia,serif;margin-bottom:.6rem}
+#img-lightbox[open]{display:flex;inset:0;margin:auto;border:0;max-width:none;max-height:none;padding:1rem;background:#06191df5;opacity:1;visibility:visible;pointer-events:auto}
+#img-lightbox:not([open]){display:none}
+#img-lightbox .lightbox-caption{color:#fff6e3;text-align:center}
+#img-lightbox img{max-height:72vh;object-fit:contain;transform:none}
+#img-lightbox .album-tools{display:flex;gap:1rem;align-items:center;color:white}
+.album-tools button{min-height:44px;background:none;border:1px solid #ffc672;color:#ffc672;padding:0 .85rem}
+#img-lightbox .lightbox-close{color:white;min-height:44px;min-width:44px}
+#recDots{gap:.5rem}
+#recDots button{width:auto;height:auto;padding:.45rem .8rem;border:1px solid var(--primary);color:var(--primary);background:none;border-radius:0;min-height:44px}
+#recDots button.active{color:white;background:var(--primary)}
+.resume-section :is(.ach-desc,.ach-org,.pw-desc,.exp-desc){font-size:1rem;line-height:1.65}
+#projects .subheading{text-transform:none}
+@media(max-width:760px){.album{grid-template-columns:1fr}.album img{height:auto;max-height:22rem}.album figure{margin-bottom:1rem}}
+
+#img-lightbox[open]{width:100vw;height:100dvh}body:has(#img-lightbox[open]){overflow:hidden}
